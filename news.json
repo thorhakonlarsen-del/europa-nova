@@ -1,6 +1,27 @@
 {
-  "updated": "2026-11-23T17:55:00.203Z",
+  "updated": "2026-11-26T16:44:51.866Z",
   "items": [
+    {
+      "date": "2026-11-25",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Deutsche Telekom invests €100 million in Mistral to accelerate sovereign AI in Europe - Intelligent CIO",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZExGWXcxaVpfZkpVaFIweWpWcEM3aExYWTRjZS12eEtCR20wRHhWbktlUGpqLUppX0VrRlljQXE5aHBQX3lrVm1nOWJrQUlfWlU3YXNsQlBhMkhMTExFUU9nWWwxVkFIUUZ5SG5ibkZRR0tyWnBVcU04akhmdWM4UU54bldBOGNtWnZsdldUaDJOS3ZSTno5OWFtbjVYRlg0OVpKenhINWdqSmVMbjNpZy1GX19jcVZWSVZ5dlJRUGVLTVNZVG9mY09Jcw?oc=5",
+      "commentary": "Deutsche Telekom has committed EUR 100 million to Mistral, binding Europe's largest telecoms incumbent to the continent's most prominent independent frontier model developer. Corporate capital of this kind substitutes, imperfectly, for the absence of a public financing vehicle capable of underwriting model training at scale, and it ties the commercial fortunes of a single European champion to the balance sheets of a handful of national incumbents. Concentration carries its own dependency risk: a sovereignty strategy resting on one laboratory is fragile in a way that a treaty-based, multi-state facility with pooled funding would not be. Whether such investments mature into genuine capability or merely into distribution deals for models trained elsewhere will determine how much sovereignty Europe actually buys."
+    },
+    {
+      "date": "2026-11-16",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Telia, Nokia form AI gigafactory alliance - TelecomTV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNlhtb0tVQUJEUlUxenM0STk3VG9ueWdBMTJoUFpWYWdELThTNUFHcE1vbUZ4Q21wMGlqTF9XaVIyV1J4Y0oyTmtpTHRBTUtrSXlCVDJGTHoxVnlLYmY4TTVmQ21nb0dLWjBMN3lBUGRWNmtka1luWVA2eGdvU25TaFJubHhZLTFiXzdWYzBDU25scV9Lc21XcnM4aEx3M3NJWnRVedIBqgFBVV95cUxQWk5Vb2cwOTg4UEdObGJ3bDM4UDZKWk1HMnpyUTR0SEJEZDV2NlJLbjBTWGlSQmFEU016cEdBcHkwb3hvNVJ1djAxM19oTXFrT1NVX2xhSTZvdjZLLWZ0aEVkZFRPOGpaZHN1cWN6R0FkYzM2Q2ZVWF9PdEdVN0hfQmlYTW1tcjVzNVFTX3JBeXNEZ01janVsS0xBODlhOU1Qb2dfYTRiN3BaQQ?oc=5",
+      "commentary": "Telia and Nokia have formed an alliance aimed at the EU's AI gigafactory programme, pairing Nordic network and energy-adjacent infrastructure with European equipment supply. The combination matters because gigafactory bids succeed or fail on power availability, grid connection and physical build capacity rather than on model research, and the Nordic region holds advantages on all three. Accelerator hardware remains the binding external dependency, so even a fully Nordic-built site leaves the most strategically sensitive layer in non-European hands. Watch whether the programme's awards cluster in the north, which would make Nordic energy policy an implicit determinant of European compute capacity."
+    },
+    {
+      "date": "2026-11-10",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Denmark’s AI supercomputer Gefion enters next chapter strengthening responsible and sovereign AI with new ownership and DKK 500 million investment - Novo Nordisk Fonden",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYV80REEybE5jOVdMWVM2T3FMTWVlSEdmdm5NSWxyMEJuVTVPR1BlU095QnRod182Y09GUTVNNHNEUzR4a2wyWDFDbWRjdXBDTnBEYzRNYmpFa2dDSWpteTdyUWNpRHlUS1RPLVh4WUVZSHRUZ3MyNmFDbHhvQ2tKMFRKMUdGaE91RXZ0N3pZajVFdmgwd0dUTXQ5N21kZlN5dWFEaG5Yc0hvOGFPaDdwMmRUaGNlNlB2U21xUHdRUVQ2QVplYm9Wb0NmRWhvUjd4OVlnTGJiUG9VWkdxaUhfVk5NVFZlMGRvZERpbGtKMmxGS2d6RkhER1RzQmZkNU45RVZVUHhSZzJjTE9KaklPdQ?oc=5",
+      "commentary": "Denmark's Gefion supercomputer passes into new ownership alongside a DKK 500 million investment, confirming that the machine will be sustained rather than left to depreciate after its initial launch. Foundation capital underwriting national compute is the closest existing analogue to the sovereign-fund model, and it demonstrates that patient, non-commercial money can hold frontier-adjacent infrastructure outside both state budgets and hyperscaler balance sheets. The structural question is whether such nationally scoped machines can be federated into something that rivals US private compute, or whether they remain research instruments serving domestic users. A pooled Nordic arrangement with shared governance would convert these isolated assets into genuine strategic capacity."
+    },
     {
       "date": "2026-11-23",
       "source": "Google News — sovereign AI Europe",
@@ -147,27 +168,6 @@
       "title": "World Wide Technology Partners With Polarise to Accelerate Europe's Sovereign AI Buildout, Starting in Oslo",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZklhMzlGYWNCR09QZU1ZLV9lLUxwdy1aY2swd2tScG16OFQ2enY0ek1XM1BQUS1DTEhYQWQ3REtFTzF1STAxVXJfVkV3MjcyTW1WcmpHMURXWUxzQ1RReFJsTlpiSGdxb3VxUmdabmRQSUw0cjNSbURqZERLcVNYeWJGVFlqSndqdk1WVWlrczRNX1NFa3ktS3ZReEM5UmlzRTdGM2VR?oc=5",
       "commentary": "Polarise has chosen Oslo as the starting point for a European sovereign AI buildout, with a US systems integrator as implementation partner — a configuration that captures both the promise and the limits of the current Nordic compute push. Norway's power and cooling advantages are precisely what a treaty-based European facility would want to draw on, but siting capacity in Oslo does not by itself place control of the stack in European hands when the integration, silicon and model layers remain foreign. The distinction between hosting compute and governing it is the one that will matter most as these projects multiply across the Nordics. Whether Norwegian capital takes an ownership position, rather than merely supplying land and electricity, will determine how much sovereignty this capacity actually confers."
-    },
-    {
-      "date": "2026-10-26",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Taiwan’s Egis Partners with France’s SiPearl to Advance CPU Chiplets for Europe’s Sovereign AI Ambitions",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUi1pUGZVTWFBdlZUMEVEd204TE05TEVlNzUteUVqSzkzNS0wenZyQmVyQnVzYkRFOTB0NXhvUVBHVVFPQ3NiU2h4bVpHVnVZbGo0aTBFRTFoZzFReEpxd281WnJhUTg?oc=5",
-      "commentary": "SiPearl's tie-up with Taiwan's Egis on CPU chiplets moves European sovereignty ambitions down to the silicon layer, where dependency is hardest to unwind and where EuroHPC's processor programme has long been the thin end of the effort. Partnering with a Taiwanese design house is a reminder that no credible European chip path avoids Asian supply chains entirely; the question is whether Europe holds the architecture and IP while outsourcing specific blocks. Compute sovereignty built on imported accelerators is rentable rather than owned, so progress on indigenous processor design has disproportionate strategic weight relative to its modest budgets. Sustained procurement commitments from European AI Factories would do more to anchor this ecosystem than further one-off partnerships."
-    },
-    {
-      "date": "2026-10-10",
-      "source": "Google News — sovereign AI Europe",
-      "title": "The World Is Building Sovereign AI, It May Still Be Borrowing Control – OpEd",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFNBb25rS1ZvbTBEaUF3Y05kRW4tN0h3TUJYcmVUbmwxdGtSdHRKNHFGdWlPVFIyV3FLSEdIMTBoT2RZU0hsQ0dkb2EtaDIzTHBtS2hWSjhlSnVackZMVmdhYUVGVXhzdncxa3d3QkZfenU3SDE5SHFnRWFodXVSTzExMGdIeTl2SEhZT3c2UER0YS01b1JLVHJvc1RxUmdVM0xfOHVKU182VXY0aFJtS2JuVQ?oc=5",
-      "commentary": "The argument that states building sovereign AI may still be borrowing control cuts directly against the prevailing European assumption that domestic data centres equal autonomy. Where chips, model weights, tooling and operational expertise all originate outside the bloc, national branding on a facility changes jurisdiction over data without changing who can withdraw the underlying capability. Europe's policy instruments have so far concentrated on infrastructure and regulation, which are the parts of the problem most amenable to public money, while frontier model capability itself remains outside public control. A durable answer requires institutional ownership of training capability, not just of the buildings it runs in."
-    },
-    {
-      "date": "2026-10-21",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Nvidia wants to turn Europe's telcos into sovereign AI factories",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0pReUFFZ2V2X3dBTnZxWHEtOTJPb0wtSjZNOUZETGFkM2wzT3ZmUjRpUmNIZkZQZ081N0VoaWJvVmNpUEl5T1N4dlNiak9ManVqcWU2dFlEM2J3M0JZX0xWdkFERWRmMnB3NkttSlc0cGhzTG5qMlFhcXVEWVFHRG9zbnB5VHNSR1p0UEVNLVFOaEtaWlY5SldJanc?oc=5",
-      "commentary": "Nvidia is positioning European telecoms operators as the hosts of national AI factories, converting incumbent network assets into the continent's inference and training capacity. The arrangement delivers domestic data residency and operator control over the facility, but leaves the accelerator stack, software ecosystem and upgrade cycle in the hands of a single American supplier — a narrower definition of sovereignty than the term implies. Telcos are attractive partners precisely because they already hold regulated, geographically distributed infrastructure, which makes them politically convenient but does not by itself build European model or silicon capability. The test will be whether European public funding attaches conditions on open weights, portability and chip diversification, or simply subsidises a rebranded dependency."
     }
   ],
   "seen": [
@@ -413,6 +413,22 @@
     "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CTG5xYmtLZ1cwcDRXS3BKSUN0TlZ2YUVfUExvZm03dWpORWpER3NVbGRXRTBRX0FIak52eGRGSV9LM05UcGRWMFoxeVl4YkEyQ1FsZTRvaGowQjBoeTJpVHYzSFNETGppT1ZQWmQwOVc",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2FmazAtWUdqSk5sVHVPajB2cVN5cGlSdFVvcmVyU0x3MVJtcUJlTkpySTlGTXJGazV2OHF2S0NhdWdiMEJ4bUludEdxREZacWhxUmJUZVNMT1pEOEZwdWJHbXA5WEdULURabExUNjZYcjFDa19xNk5zX0ViVnN0cV8yZExKWnpFbHJZbUxydHE2QQ",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjg5RjRORXRfMGdCekZybFlFN2hCaE80R0NWa0txU0FhcE53N3M0aGgyVmpGd1BVRWZKWFJhYU9JSk5YQWw3cTlSbUlyczNodllpakVvSVZvRU5JR2VTNERSLUIyZ2x0NTBtZUFlanFBMFJnamtCX09LaTlpOGtjWENHN3FURUUxUTBONDBLeXlTYVYzak8wQjIxUnlMTG8yd1VDN3E4a0Y2a3lhTXRObUlFLW5MQnlER1RqWmxLSVNFLWFT"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjg5RjRORXRfMGdCekZybFlFN2hCaE80R0NWa0txU0FhcE53N3M0aGgyVmpGd1BVRWZKWFJhYU9JSk5YQWw3cTlSbUlyczNodllpakVvSVZvRU5JR2VTNERSLUIyZ2x0NTBtZUFlanFBMFJnamtCX09LaTlpOGtjWENHN3FURUUxUTBONDBLeXlTYVYzak8wQjIxUnlMTG8yd1VDN3E4a0Y2a3lhTXRObUlFLW5MQnlER1RqWmxLSVNFLWFT",
+    "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG5icEJ2X2FHSlByQWNnS2EwUzVrM0F5NUhaZElKTGEzWUxwbFdnaEJETXc0U0RDMHktQ190RTRPVWZUOHg3S1psS1VPMVNvTEc0TXlfOFkzLURzMHh1X0VteVdlSjhpNVRpVEVzVlhNdmVJUHpENndWOFdOUXZnWExlUDVGQlZ0RWQ0SGdZODgxM1BqN1Jpd0dLRzBYWWF5U2pUZ0t3",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZExGWXcxaVpfZkpVaFIweWpWcEM3aExYWTRjZS12eEtCR20wRHhWbktlUGpqLUppX0VrRlljQXE5aHBQX3lrVm1nOWJrQUlfWlU3YXNsQlBhMkhMTExFUU9nWWwxVkFIUUZ5SG5ibkZRR0tyWnBVcU04akhmdWM4UU54bldBOGNtWnZsdldUaDJOS3ZSTno5OWFtbjVYRlg0OVpKenhINWdqSmVMbjNpZy1GX19jcVZWSVZ5dlJRUGVLTVNZVG9mY09Jcw",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkxOTmpLV01jZ2VBN0YxM040bXhRbXp3LXZjZVR6N3pQWGNRN0pLcWM3X3VXTUtYNUlHVkI2S05tdGNicTFfOEJqNEhRcTZNbWdCbnZQMjczQ0ZGX1N4MFVoeFlNRDBKX0xLT3hFVlVTWWJhSGc0SWlrd2pNY3JvTHNIb3M",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczNFYkJoUy00bEp1LWNJcTA2S3VhMUxScFNXNHFsRG94LUFyXzJURVBzTzBxMU1Kd09ONjhOdHAtV2hIbTZURjBhdEtSQmR1RndCLVRlZ3VaMHJjb2l4OVBFNGVaVUlYSWlxQjVaY0pMa0dkaEFLY2lLYk4wTjE1eE9OcE9PZGRHRk5qenNFZFhpN2NHcmNLSjRR",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3VYUUxMLW9pYkFKMDI2b3VoSmc2VExqVkFaWE1veUJOUkwtVnphZ0k2TWhGbkxyMFo1RmJtNWNqeE5xTGExN3U1UG5mNEJXYlVIcjlUd2h3cWh6MVEyYjM4ek1zTkxGZjZmUnVnUU1kLUd6NzduX25udnNjeDM2TXVScVQydFpwNDB1ekppZFhrZ3FxSFE",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFd6TUZpTmF2UFZiZkR2UWpPY3lVd2tUY2hfc2xsLU5HR25QcXc2V24tLWt1ZUhNR1laNVpKTnlaVVdjLXh1dEgwUjNTN21FUnVLNGMtVmRkd2JOcEZ1SEdhN3o2TTh5OHdXOTZQaW4zVGFyTE1SVWZVZTNINlQ1SXMyVjNkYTdhVUt2ZTRfajhGSXBuWXN6Z0NSTEhvNFU",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLV9MUmotYlVSbXpwVFhHQUF1TVZfTnhmczZmUUZQMHBiZllURHB2TWpCUm9ZVVh6bXhTNjczdTFKbExvcExhQ0x6UUdqQzg0dVBncU5FSy1kbWhhejd1bGUyMENKSXRLRzNwX1hmZ1Y2STNwTld5eG5LZW56ZWp6NGdKMlEwNVFLWTJDVmFYVl9rU19wRnVLVy0xbXpWem5DUVdGVlVBN2xQTGl1dDBmcFVtb1lzTzFYMWhYeUtJWll0NFNtdjBpVFQ0amw",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnRZMC1WUnhxNlNzX3JKWWZMY2N4dWpaTFQtOXRESFNycTlXRURjN2dJblg0YnBVWmxoc3JBdmhEbDhkelZ0NnJZQi0yazd3eWpBdms2d1BKZ3owdGtGR2duaWxtY1Nzb0ZsZDVjZGoyZ2tIaDU0aE52cng1NU9XTDY3RWpNYWprNERIeGFqWGpueGJnakE",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0t0b2RHOVFfd2pBbnlmY2xUOHRTNDBPc0hfWVp6YWJOQ3RPb05PWHR0U1pCVDRaS296Ti1yMVN0b3NxOTlsMXdiS1luRVpjYWhTLXZkY09Ib1ZENVZKMWU5WkF5ampLb2JWSk02RXFJa21RN2pQbEtwZlVKWk95eW1SR0RLUS1oQWdJbVZBNUdUdzBFY1E",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlFzYUU4QTFmVjQ5bE1yRUlTWGR1Y1Q2RmJ3c1FiWnJpc0FhalRfUnRTcXA3bE9IOVdXVWxVamJQYnNjSkxaMjc0Uy05WXlyQ2duQnpnYW5TM1J6Nnd2YjE4UHZ3dXdTTmRqS29lSWhGcjdZRTAwZHZ2MGJWY3FTZDl5MEh2Zm1WNWUzUzU3YXI5d0tFdW56QTlGV08",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNlhtb0tVQUJEUlUxenM0STk3VG9ueWdBMTJoUFpWYWdELThTNUFHcE1vbUZ4Q21wMGlqTF9XaVIyV1J4Y0oyTmtpTHRBTUtrSXlCVDJGTHoxVnlLYmY4TTVmQ21nb0dLWjBMN3lBUGRWNmtka1luWVA2eGdvU25TaFJubHhZLTFiXzdWYzBDU25scV9Lc21XcnM4aEx3M3NJWnRVedIBqgFBVV95cUxQWk5Vb2cwOTg4UEdObGJ3bDM4UDZKWk1HMnpyUTR0SEJEZDV2NlJLbjBTWGlSQmFEU016cEdBcHkwb3hvNVJ1djAxM19oTXFrT1NVX2xhSTZvdjZLLWZ0aEVkZFRPOGpaZHN1cWN6R0FkYzM2Q2ZVWF9PdEdVN0hfQmlYTW1tcjVzNVFTX3JBeXNEZ01janVsS0xBODlhOU1Qb2dfYTRiN3BaQQ",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVdqVVNXMkJFM1FQNHBLTDljRVFEcVJzMXh5SEhkNjYwSGRRbjdmNnNYam9GdDhUVVF4LXBhNlY2YWRMX19laEhYRkdZZFVBWjJMU3Q4STZQb1VoVFlsd25PV0w4MTU1NHFJNjAzdkF2aS1rTjNuby1xbXpMWUhrVU00MVlkYWpIM1JYbGZzdmlmZ1NTSDNB",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU2tBd2V6dkZISjBDRlVTNkdrN25wS3ZJVjdFYWlTbTFjODVZeFJaVWdPVzZuY2VRMGZkZkJuNVFJZXFRZmZXbXhUaVpRcF9NR0dmRGd6a0o2NW55SXRTRjA3VklCMHQzUnBsUm1IR1Q4bG1OREg4b3ZHWV9xbVlzcGxNWkRoMXNGbWd0d1hPZ3NHYV8wdkNtMFU5OEpETGFpXzl0b2JhU3hEWFByd2tlU3JRX0x3QUZyVmhmeVZGUGEzTDdSTFN0M3pKNDF0cm11RXlQeEpVVFpETmFLX09jLQ",
+    "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYV80REEybE5jOVdMWVM2T3FMTWVlSEdmdm5NSWxyMEJuVTVPR1BlU095QnRod182Y09GUTVNNHNEUzR4a2wyWDFDbWRjdXBDTnBEYzRNYmpFa2dDSWpteTdyUWNpRHlUS1RPLVh4WUVZSHRUZ3MyNmFDbHhvQ2tKMFRKMUdGaE91RXZ0N3pZajVFdmgwd0dUTXQ5N21kZlN5dWFEaG5Yc0hvOGFPaDdwMmRUaGNlNlB2U21xUHdRUVQ2QVplYm9Wb0NmRWhvUjd4OVlnTGJiUG9VWkdxaUhfVk5NVFZlMGRvZERpbGtKMmxGS2d6RkhER1RzQmZkNU45RVZVUHhSZzJjTE9KaklPdQ",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYk5wQ2plakxZRmdfRWlRUmc2dnVKZVgzOUFvSUlocTNZN2J3N0RqLUpOVEVCaVFpUVp0aEtkeTFUend1X25IWmtFVjgxS2xHeWFZLUdSTDVab3Ixa1FVNFZHSnpwRUFyblZpRlVmd1d5X0JJZVVBT2liZWpIYnVtQkt6M19Hb1N0UmZoTEhVMEZBNDlFN254Mi1oZzllcmVGSGJFS2hDZzVoY0dwN1AyTVJQV21QSnQ3TTU5elVsWFgtZUJLZFVJTFlEdHdDYlZJTWZn"
   ]
 }
