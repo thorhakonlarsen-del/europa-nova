@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-26T16:44:51.866Z",
+  "updated": "2026-11-30T18:57:43.434Z",
   "items": [
+    {
+      "date": "2026-11-30",
+      "source": "European Commission — Press Corner",
+      "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+      "commentary": "The Commission has taken delivery of a blueprint from its Special Envoy for Industrial AI setting out how Europe might convert its industrial base into an AI advantage, a framing that deliberately plays to the continent's manufacturing strengths rather than contesting consumer-facing model development head-on. The strategic question the blueprint cannot dodge is whether applying AI to European industry while the underlying frontier models and much of the compute remain foreign-controlled constitutes sovereignty or merely sophisticated dependency. An envoy-authored blueprint is advice, not budget, and its weight will be judged by whether it feeds concrete instruments such as AI Factories, InvestAI or the Cloud and AI Development Act. Watch for whether the Commission's follow-up addresses the model layer and compute ownership, or confines itself to diffusion and adoption targets."
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Google News — sovereign AI Europe",
+      "title": "German Company Helsing Reveals Clarity, Europe’s Sovereign AI War Brain - Eyes Only with Wes O'Donnell",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Zanc4RFY0UlB2enNpNWFJU1Btb0s1aGhNTUxvRGtZZnBzaXROMVlyZks5eVJrdzdrVjh2VndUTDNpTUVNaXNaTzVaTzZhTFJQTEtsR18xckNmMVBDdmcyMHNTRXdWWTF2LTVLYkpzN3ZtT01nSHU0?oc=5",
+      "commentary": "Helsing's unveiling of Clarity, presented as a sovereign European command-and-control AI system, shows that defence remains the one domain where European buyers will pay a premium for provenance and refuse foreign-hosted inference outright. Defence procurement thereby becomes an unintended industrial policy instrument, funding European model and systems capability that civilian markets have so far declined to underwrite at scale. The dependency question simply shifts down the stack, however, to the chips and training infrastructure behind such systems, which remain largely outside European control. Whether this capability stays ring-fenced in defence or seeds a broader European frontier ecosystem is the variable worth tracking."
+    },
     {
       "date": "2026-11-25",
       "source": "Google News — sovereign AI Europe",
@@ -154,20 +168,6 @@
       "title": "European Sovereign AI, Cloud Not Ready for Major Banks: Temenos CEO",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY096NnFJTHRNRTBQU2QwZktNak5GdUZGYVNTWV8ybXhfV1hzQzFzQ0RNM1A2MG51bmtjOGZSUm5DdVI3WW4wa21vaXFvOW5tbjZieGVhLUM4MkpuUlgxMkQ5d3A2NlE0TUprRU85bk9HeFNQcHJRd1YyZVBaMDhqM3h0ODRjbFlsZHA1aldYWWJwR0g2dEdZQ3RrdTQyTW8?oc=5",
       "commentary": "The chief executive of a major European core banking software vendor has stated publicly that European sovereign AI and cloud offerings are not yet fit for large banks, which converts an abstract dependency argument into a concrete procurement verdict. Such judgements are self-reinforcing: if Europe's own financial infrastructure providers conclude that domestic alternatives cannot carry regulated workloads, the continent's banks will deepen their reliance on a handful of non-European model and cloud suppliers, and the associated concentration risk will migrate into the financial system itself. Supervisors concerned with operational resilience should read this as a capability gap rather than a vendor complaint. Closing it demands sustained public investment in production-grade European compute and models, not only regulatory pressure on the demand side."
-    },
-    {
-      "date": "2026-10-29",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Semidynamics and Nokia Explore Collaboration to Strengthen Europe’s Sovereign AI Capabilities",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWp4YTJXQ2NUMG9BTVVqWU1wWDQ2QnZFTk53bExiRjdJOG45eHpmblpodTFfb3ZZczRxZjR5eUl6YjBMdjBib1Z1aGNxaGRIdFBzM2FnT2g0Ul9vbHIzemttdVpTR1VreHZnWHBqYmZrRlA1WjktOUdjazVZaW9lTUZOZHhPcHFoUjREaS1KRDlNR1BrcWpsUVlVUXdaZmtuWUdRWWNRYnlQRnFlZGR5T2FqLTFsVHAyS19zNk1hNDVuLWw1VmxRNGtNeW5oVW9v?oc=5",
-      "commentary": "A Spanish processor design house and a Finnish network equipment maker are exploring joint work on European sovereign AI capability, touching the layer of the stack where Europe is thinnest — silicon and the systems built around it. Partnerships of this kind matter less for their immediate output than for whether they can assemble enough demand to justify European chip design at frontier-relevant scale, something no single national programme has achieved. The exploratory framing is a reminder that industrial coordination in Europe still depends on bilateral corporate initiative rather than a standing institution with its own budget and mandate. A treaty-backed procurement commitment would give such efforts the guaranteed offtake that currently only US hyperscalers can provide."
-    },
-    {
-      "date": "2026-10-22",
-      "source": "Google News — sovereign AI Europe",
-      "title": "World Wide Technology Partners With Polarise to Accelerate Europe's Sovereign AI Buildout, Starting in Oslo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZklhMzlGYWNCR09QZU1ZLV9lLUxwdy1aY2swd2tScG16OFQ2enY0ek1XM1BQUS1DTEhYQWQ3REtFTzF1STAxVXJfVkV3MjcyTW1WcmpHMURXWUxzQ1RReFJsTlpiSGdxb3VxUmdabmRQSUw0cjNSbURqZERLcVNYeWJGVFlqSndqdk1WVWlrczRNX1NFa3ktS3ZReEM5UmlzRTdGM2VR?oc=5",
-      "commentary": "Polarise has chosen Oslo as the starting point for a European sovereign AI buildout, with a US systems integrator as implementation partner — a configuration that captures both the promise and the limits of the current Nordic compute push. Norway's power and cooling advantages are precisely what a treaty-based European facility would want to draw on, but siting capacity in Oslo does not by itself place control of the stack in European hands when the integration, silicon and model layers remain foreign. The distinction between hosting compute and governing it is the one that will matter most as these projects multiply across the Nordics. Whether Norwegian capital takes an ownership position, rather than merely supplying land and electricity, will determine how much sovereignty this capacity actually confers."
     }
   ],
   "seen": [
@@ -429,6 +429,11 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVdqVVNXMkJFM1FQNHBLTDljRVFEcVJzMXh5SEhkNjYwSGRRbjdmNnNYam9GdDhUVVF4LXBhNlY2YWRMX19laEhYRkdZZFVBWjJMU3Q4STZQb1VoVFlsd25PV0w4MTU1NHFJNjAzdkF2aS1rTjNuby1xbXpMWUhrVU00MVlkYWpIM1JYbGZzdmlmZ1NTSDNB",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU2tBd2V6dkZISjBDRlVTNkdrN25wS3ZJVjdFYWlTbTFjODVZeFJaVWdPVzZuY2VRMGZkZkJuNVFJZXFRZmZXbXhUaVpRcF9NR0dmRGd6a0o2NW55SXRTRjA3VklCMHQzUnBsUm1IR1Q4bG1OREg4b3ZHWV9xbVlzcGxNWkRoMXNGbWd0d1hPZ3NHYV8wdkNtMFU5OEpETGFpXzl0b2JhU3hEWFByd2tlU3JRX0x3QUZyVmhmeVZGUGEzTDdSTFN0M3pKNDF0cm11RXlQeEpVVFpETmFLX09jLQ",
     "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYV80REEybE5jOVdMWVM2T3FMTWVlSEdmdm5NSWxyMEJuVTVPR1BlU095QnRod182Y09GUTVNNHNEUzR4a2wyWDFDbWRjdXBDTnBEYzRNYmpFa2dDSWpteTdyUWNpRHlUS1RPLVh4WUVZSHRUZ3MyNmFDbHhvQ2tKMFRKMUdGaE91RXZ0N3pZajVFdmgwd0dUTXQ5N21kZlN5dWFEaG5Yc0hvOGFPaDdwMmRUaGNlNlB2U21xUHdRUVQ2QVplYm9Wb0NmRWhvUjd4OVlnTGJiUG9VWkdxaUhfVk5NVFZlMGRvZERpbGtKMmxGS2d6RkhER1RzQmZkNU45RVZVUHhSZzJjTE9KaklPdQ",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYk5wQ2plakxZRmdfRWlRUmc2dnVKZVgzOUFvSUlocTNZN2J3N0RqLUpOVEVCaVFpUVp0aEtkeTFUend1X25IWmtFVjgxS2xHeWFZLUdSTDVab3Ixa1FVNFZHSnpwRUFyblZpRlVmd1d5X0JJZVVBT2liZWpIYnVtQkt6M19Hb1N0UmZoTEhVMEZBNDlFN254Mi1oZzllcmVGSGJFS2hDZzVoY0dwN1AyTVJQV21QSnQ3TTU5elVsWFgtZUJLZFVJTFlEdHdDYlZJTWZn"
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYk5wQ2plakxZRmdfRWlRUmc2dnVKZVgzOUFvSUlocTNZN2J3N0RqLUpOVEVCaVFpUVp0aEtkeTFUend1X25IWmtFVjgxS2xHeWFZLUdSTDVab3Ixa1FVNFZHSnpwRUFyblZpRlVmd1d5X0JJZVVBT2liZWpIYnVtQkt6M19Hb1N0UmZoTEhVMEZBNDlFN254Mi1oZzllcmVGSGJFS2hDZzVoY0dwN1AyTVJQV21QSnQ3TTU5elVsWFgtZUJLZFVJTFlEdHdDYlZJTWZn",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Zanc4RFY0UlB2enNpNWFJU1Btb0s1aGhNTUxvRGtZZnBzaXROMVlyZks5eVJrdzdrVjh2VndUTDNpTUVNaXNaTzVaTzZhTFJQTEtsR18xckNmMVBDdmcyMHNTRXdWWTF2LTVLYkpzN3ZtT01nSHU0",
+    "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYWpjVGFpbFk5cU8wLW1yaC1LcXIxV2FnekRCYVhkTjM3Wl9rdVRDNmpSS3NiVHRaY292NVU2djJ1VE93Wk9GYnU5am9xY19yRTlRdkV4QkRsU2dRUF9vbVptRks0UVdDdlFQcHdDbXh0eDd5Y3FJVW1vSHpWRi02ZWhVVExkMmMzWlBsNzU1UjY1dUhRVlZLVHBOT3o"
   ]
 }
