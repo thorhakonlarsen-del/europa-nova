@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-30T18:57:43.434Z",
+  "updated": "2026-12-04T06:41:32.568Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "source": "Google News — sovereign AI Europe",
+      "title": "CPU collab releases sovereign server for European AI",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTFGRm1SYmV4Zk1OUmJVRFdpSWtMQ2tkYlNBRGtrZkpjem9oU3V4NU56ZkdpaUpyTF9FSTQwM3UzRV9INFVQMjVmVUEyMDB2a2JxdnBzMVEyc0JGQjNWdFFIWmJaNU1sSVAybjRrNGVnLVdOaHpSZExob2ZoenZqWFpVWmdMdGV2VUw0ODdNZ3BEa3kyclc5V05SN1Y3RHJjSkFLT3ltUlRUMEk?oc=5",
+      "commentary": "A collaboration on processor design has produced a server platform pitched explicitly as sovereign infrastructure for European AI workloads, moving the sovereignty debate down the stack from applications and models to the silicon and system level. Hardware independence is the hardest layer to reconstitute, because it depends on fabrication capacity, interconnect, and software ecosystems that Europe does not control end to end, and a single server release does not change that arithmetic. What matters is whether public procurement — AI Factories, national HPC centres, defence and public-sector cloud — creates guaranteed demand large enough to carry such platforms past the first product generation. Without an anchor buyer willing to accept early performance penalties against incumbent accelerators, sovereign server efforts risk remaining demonstrations rather than a supply chain."
+    },
+    {
+      "date": "2026-12-03",
+      "source": "European Commission — Press Corner",
+      "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+      "commentary": "The Commission President's address to the Adopt AI Summit, convened alongside the French presidency, signals that Brussels is weighting adoption and diffusion across industry as heavily as rulemaking in its AI agenda. Adoption framing cuts both ways for sovereignty: faster uptake by European firms strengthens the demand side of the market, but if the models and cloud layers beneath that uptake are American, accelerated diffusion deepens dependency rather than reducing it. The open question is whether adoption instruments will carry any requirement or preference for European-controlled compute and model provision, or remain technology-neutral by default. How that choice is resolved will determine whether the next phase of EU AI policy builds domestic capability or simply enlarges the customer base for non-European providers."
+    },
     {
       "date": "2026-11-30",
       "source": "European Commission — Press Corner",
@@ -154,20 +168,6 @@
       "title": "Philip R. Lane: AI adoption in Europe",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
       "commentary": "A member of the ECB's Executive Board devoting a set-piece speech to AI adoption in Europe signals that the central bank now treats diffusion of the technology as a macro-financial variable rather than a sectoral curiosity. For sovereignty, the salient question underneath adoption statistics is whose models and whose compute European firms are adopting, since productivity gains routed through non-European providers create recurring external payments and a dependency that monetary authorities cannot supervise. Central bank framing matters politically because it lends adoption arguments a fiscal and stability vocabulary that finance ministries respond to more readily than industrial-policy appeals. Expect the adoption-versus-dependency tension to become the pivot on which European compute and model-building budgets are justified."
-    },
-    {
-      "date": "2026-10-22",
-      "source": "Google News — sovereign AI Europe",
-      "title": "World Wide Technology Partners With Polarise to Accelerate Europe's Sovereign AI Buildout, Starting in Oslo",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUjhpSzUyUjRwYzhQS0ZXbmFTamF6eEhFOUM5SUMyRDNQQkduQzhZSHJLYmxHUVhHTnNOSmEtMnpuc0ZpTV9pa1VxWlU0dnJPUlhMdnJvcnNwUXhSX1ZybmoyOFU3Zm1mTjRSWHhzVnVQeVBZV2M5bk41a0VCRWxseFUxREtka29oVWtpQVY1QUg4anNFZlpHYUk2Z2Y0RXY1RWpWTG5TVkU2OFVCdTV4cjNLVjE1VFZ0M1JXX203WktiN3hHRkpKMVBJNExTYnRTbzNTMGR6TkE0Rk1KVXBRMEFzRXJaM2t1eFR5WVhXV1Y1aHJx?oc=5",
-      "commentary": "A US systems integrator and the European operator Polarise have tied up to build sovereign AI capacity with Oslo as the starting point, confirming that Nordic power and cooling economics are now the natural anchor for European compute. The choice of Norway matters institutionally as well as physically: a country outside the EU, but inside the European energy and capital system, is becoming the site where continental AI infrastructure is actually poured. The arrangement also illustrates the recurring pattern in which European sovereignty projects are delivered with substantial non-European technical and commercial involvement, which shapes who controls the operating layer over time. Whether Oslo becomes a host site or a genuine locus of European control will depend on how ownership, procurement and financing are structured as the buildout scales."
-    },
-    {
-      "date": "2026-10-28",
-      "source": "Google News — sovereign AI Europe",
-      "title": "European Sovereign AI, Cloud Not Ready for Major Banks: Temenos CEO",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY096NnFJTHRNRTBQU2QwZktNak5GdUZGYVNTWV8ybXhfV1hzQzFzQ0RNM1A2MG51bmtjOGZSUm5DdVI3WW4wa21vaXFvOW5tbjZieGVhLUM4MkpuUlgxMkQ5d3A2NlE0TUprRU85bk9HeFNQcHJRd1YyZVBaMDhqM3h0ODRjbFlsZHA1aldYWWJwR0g2dEdZQ3RrdTQyTW8?oc=5",
-      "commentary": "The chief executive of a major European core banking software vendor has stated publicly that European sovereign AI and cloud offerings are not yet fit for large banks, which converts an abstract dependency argument into a concrete procurement verdict. Such judgements are self-reinforcing: if Europe's own financial infrastructure providers conclude that domestic alternatives cannot carry regulated workloads, the continent's banks will deepen their reliance on a handful of non-European model and cloud suppliers, and the associated concentration risk will migrate into the financial system itself. Supervisors concerned with operational resilience should read this as a capability gap rather than a vendor complaint. Closing it demands sustained public investment in production-grade European compute and models, not only regulatory pressure on the demand side."
     }
   ],
   "seen": [
@@ -434,6 +434,11 @@
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Zanc4RFY0UlB2enNpNWFJU1Btb0s1aGhNTUxvRGtZZnBzaXROMVlyZks5eVJrdzdrVjh2VndUTDNpTUVNaXNaTzVaTzZhTFJQTEtsR18xckNmMVBDdmcyMHNTRXdWWTF2LTVLYkpzN3ZtT01nSHU0",
     "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYWpjVGFpbFk5cU8wLW1yaC1LcXIxV2FnekRCYVhkTjM3Wl9rdVRDNmpSS3NiVHRaY292NVU2djJ1VE93Wk9GYnU5am9xY19yRTlRdkV4QkRsU2dRUF9vbVptRks0UVdDdlFQcHdDbXh0eDd5Y3FJVW1vSHpWRi02ZWhVVExkMmMzWlBsNzU1UjY1dUhRVlZLVHBOT3o"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYWpjVGFpbFk5cU8wLW1yaC1LcXIxV2FnekRCYVhkTjM3Wl9rdVRDNmpSS3NiVHRaY292NVU2djJ1VE93Wk9GYnU5am9xY19yRTlRdkV4QkRsU2dRUF9vbVptRks0UVdDdlFQcHdDbXh0eDd5Y3FJVW1vSHpWRi02ZWhVVExkMmMzWlBsNzU1UjY1dUhRVlZLVHBOT3o",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVVMzNEJqZ2Y3Y24yTGRCYzVfa0hoWmVwd0hCYlV0QktQVU54czBYUDllWlMzY2czc3M3NUNnWmIyVk1CX3UtVFd2cTRqMGg5UkNQZlUyejRQblc3M2N4QzRRNVRwVklBb3otbjVmdGxmZzhySW53M2dNX3hhZlF4X1hWTzZ2N0hMZkJoMnJEVDBXa2U2cGtDOWdXS005VlJ2NC1WX2M4dnF5QXFOVHVKRkdJeWF5aGNGSGlmWF9nYzNoYk12SEN6RlNoQWp3R0RPR19vNV9R",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTFGRm1SYmV4Zk1OUmJVRFdpSWtMQ2tkYlNBRGtrZkpjem9oU3V4NU56ZkdpaUpyTF9FSTQwM3UzRV9INFVQMjVmVUEyMDB2a2JxdnBzMVEyc0JGQjNWdFFIWmJaNU1sSVAybjRrNGVnLVdOaHpSZExob2ZoenZqWFpVWmdMdGV2VUw0ODdNZ3BEa3kyclc5V05SN1Y3RHJjSkFLT3ltUlRUMEk",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+    "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
   ]
 }
