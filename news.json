@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-04T06:41:32.568Z",
+  "updated": "2026-12-07T19:00:55.264Z",
   "items": [
+    {
+      "date": "2026-12-04",
+      "source": "Google News — sovereign AI Europe",
+      "title": "SiPearl and Axelera to launch sovereign AI server pairing European CPU and AI accelerator",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzhEdzg0U1dlRV9CSFg4MDNpbGhlYTBQT0VpV245elBMc0lNSXFtYThiZ3F6N0lOekhJemlFZzVPNDFOeFp6LTJUcDVCemtzaWZNaUplRUwzcnRTVlZjM2FhTzlGR1FJRnEzeDB0WXQ5VTkzZjhXU05fT1JOaTFGNlRpcjNPQ1plejZETkFCT1pQbkc1dUNCNGRvVUZ5dlNRRU9XWGFFaXZPUFFGZ09mR00xM1NBUXhObE94dWhQbWd2YUc3SGpUTmpOM2c?oc=5",
+      "commentary": "Pairing a European general-purpose processor with a European inference accelerator addresses the hardware layer of dependency that most sovereignty initiatives quietly leave untouched, since compute procured on the open market still routes value and export-control leverage outside the continent. The decisive question is not whether such a machine can be built but whether public buyers — AI Factories, national research centres, defence ministries — will commit volume orders large enough to carry the silicon through several generations. Without anchor demand of that kind, the project risks becoming a demonstrator rather than a supply chain. A treaty-based facility with its own long-horizon procurement budget would be one of the few European actors capable of providing that guarantee."
+    },
+    {
+      "date": "2026-12-04",
+      "source": "ECB",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "commentary": "A sitting Governing Council member framing AI as an opportunity for the euro area signals that monetary authorities now treat the technology as a determinant of productivity and, by extension, of the growth path underlying price stability. The unresolved tension is that euro-area adoption at scale would deepen reliance on a handful of non-European model providers and cloud operators, converting a productivity story into a concentration exposure that sits awkwardly across monetary and financial-stability mandates. Central bank attention tends to precede supervisory expectations, and operational dependency on foreign inference infrastructure is the natural next item on that agenda. Should the ECB begin treating model-provider concentration as a stability variable, the case for European-controlled frontier capacity acquires an argument that is prudential rather than merely industrial."
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Google News — European AI compute",
+      "title": "Europe Has 35 National LLMs and None Are Competitive: Inside The54’s Push for AI Sovereignty",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOERBTU1HSVlYc2FLR1VTcl9aRGlhcjFqdEVmWlpHUkZTamp2SENBZUNTMFFjb01XdVZhX1c4WUQwa2pJZWZ4alRfUTY0WHJZTTJWOXJSQURSaTEzVmpwNS01QzR5RGNJT1N1ckdUckhwcmpEZDlFdjhFenRxNDRkc2NQRi1DNjZXZ2Fld0JrSVVYdw?oc=5",
+      "commentary": "Counting 35 national language models while judging none competitive captures the structural defect in Europe's approach: capital and talent are dispersed across member-state projects, each too small to reach the frontier and none able to pool with the others. Fragmentation of this kind is not corrected by additional national programmes, because the incentive to claim a domestic champion is political rather than technical. The CERN precedent suggests the alternative is a single shared facility that members fund jointly and use in common, trading symbolic ownership for actual capability. Whether European governments can accept that trade remains the binding constraint on any credible frontier effort."
+    },
     {
       "date": "2026-12-03",
       "source": "Google News — sovereign AI Europe",
@@ -147,27 +168,6 @@
       "title": "EU leaders to debate AI sovereignty and safety at informal summit in Dublin - INSIGHT EU MONITORING",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRW1keUd3RDQybnVjWmlQbEdZQms2cU5ua3FwQ3Z4MDg0aWJsUDdDallqY1cwdERVamxXQXhoOFpzVi1mVzktMlJTeWlqdzIybkVweVAzZnkzUklkRHJraE9SLUhBdS10Y0FJVHpodkFFSlFIanlOTlZCYXZZRkc0emRpYS1zNkhzazlxa2M4QUpORG5PVmVVRUdVMXMtX182OGh6Q01jSGlLUUl6SDRZSVd5Yld3eXh0dDBZS1pzc3ptbWhOMXFMeHBMa3lJZkE2Q3RsS0V4dmliQQ?oc=5",
       "commentary": "Placing AI sovereignty and safety on the agenda of an informal European Council meeting moves the question out of the Commission's digital portfolio and into the hands of heads of state and government, where budgetary and treaty-level decisions are actually made. Informal summits produce no binding conclusions, but they set the terms on which later funding and legislative packages are negotiated, and they reveal which capitals are prepared to pay for capability rather than regulation alone. The pairing of sovereignty with safety in the same discussion matters, because it suggests leaders are not yet treating the two as a trade-off. Whether this translates into an institutional vehicle with its own balance sheet, rather than another coordination mechanism layered over national programmes, is the test to watch in the months after Dublin."
-    },
-    {
-      "date": "2026-11-02",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Mistral CEO: Europe faces ‘complete trap’ without frontier AI - POLITICO.eu",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFFFeVZFTXIydmlKWWQ0cXZELXFzZ3QxZm1BS2haWjY4Y01tb0loVjNReXQ3SHEyQTN5Z3BGQWo1TGtSci1qV1VoM1U4cFRnSXBRb2RmUFFVNGFGUC1ELVc1aUtsa0xZc0l2aG14dVZYZWdpUm9uakVDOHhhYVp6bEtkN2JCQkFHSURB?oc=5",
-      "commentary": "Europe's most prominent independent model developer arguing publicly that the continent is trapped without frontier capability sharpens the distinction between adopting AI and building it. The framing cuts against the comfortable position that Europe can specialise in applications and regulation while importing the underlying models, since application layers built on foreign frontier systems inherit their pricing, availability and terms. Coming from a commercial actor, the claim carries an obvious interest, but it also exposes how thin the European frontier field is when a single firm can speak for it. The policy question that follows is whether frontier development should remain dependent on venture-backed national champions or be underwritten by a public, multi-state structure insulated from market cycles."
-    },
-    {
-      "date": "2026-11-03",
-      "source": "European Commission — Digital Strategy",
-      "title": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
-      "url": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
-      "commentary": "Funding a modular multilingual AI platform for European news and audiovisual media treats information infrastructure as a domain where dependency on non-European providers carries civic as well as commercial cost. Multilingual capability is one of the few areas where European requirements genuinely diverge from those of the dominant US and Chinese labs, giving public procurement real leverage over what gets built. The open question is which models the platform will sit on top of, since a public-interest interface running on imported frontier systems relocates the dependency rather than removing it. Procurement of this kind will matter most if it is designed to create demand that a European frontier capability could eventually serve."
-    },
-    {
-      "date": "2026-10-30",
-      "source": "ECB",
-      "title": "Philip R. Lane: AI adoption in Europe",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
-      "commentary": "A member of the ECB's Executive Board devoting a set-piece speech to AI adoption in Europe signals that the central bank now treats diffusion of the technology as a macro-financial variable rather than a sectoral curiosity. For sovereignty, the salient question underneath adoption statistics is whose models and whose compute European firms are adopting, since productivity gains routed through non-European providers create recurring external payments and a dependency that monetary authorities cannot supervise. Central bank framing matters politically because it lends adoption arguments a fiscal and stability vocabulary that finance ministries respond to more readily than industrial-policy appeals. Expect the adoption-versus-dependency tension to become the pivot on which European compute and model-building budgets are justified."
     }
   ],
   "seen": [
@@ -439,6 +439,14 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTFGRm1SYmV4Zk1OUmJVRFdpSWtMQ2tkYlNBRGtrZkpjem9oU3V4NU56ZkdpaUpyTF9FSTQwM3UzRV9INFVQMjVmVUEyMDB2a2JxdnBzMVEyc0JGQjNWdFFIWmJaNU1sSVAybjRrNGVnLVdOaHpSZExob2ZoenZqWFpVWmdMdGV2VUw0ODdNZ3BEa3kyclc5V05SN1Y3RHJjSkFLT3ltUlRUMEk",
     "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
     "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-    "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUcwZ0UycXdGc2Y3STlxeGtCRnhRQmNuZUV5elFxcmRzLTZhZVpVeUV0bVMwclJ1akxMR212UHh0a29HMnlUMFVzbXdJcDVZSHNUc3FOUU9mUEFzNU44WjVTenNKQWFqdGNnVXJwSEZ3S0tlNnBXX09oZEJDN0JXNkNQQlRlVnFmM1BWVDBBQ0QyZndzQlBUVEhRTGNObllNX05wQTVaeTFwWlVwNFhsVzlLQQ",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjFTTG9tVEtDOHU0cUR1dkZXX3ZBYkpoaFJBRmg5MDBlb21OMl80QUhUVDhvTXdYNlNvdUVrM3Z1eVNJbnBjSmljM1pVOW1FRHFaY0ZpYnhoZjRXanpQZXhxYTN5UDIzSUI2c0dDN25jYzU2cDFlRmF2akI1bnZNZVJ0eFFRTklzb2Nxc2VwRm5mM1dC",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VQVE3RTcxM1ZqWDkxZmFPZzZkeXI5WlhiZ296V2tSNDdRZ3pNMzZJeUk5TUljOG05Y19icWlueHlncjJjVE53Y25WWjBpNGZldTBNNkpmNjBrNy1nZTcxd18tYmxrakZCZlRvUWFwT3I",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzhEdzg0U1dlRV9CSFg4MDNpbGhlYTBQT0VpV245elBMc0lNSXFtYThiZ3F6N0lOekhJemlFZzVPNDFOeFp6LTJUcDVCemtzaWZNaUplRUwzcnRTVlZjM2FhTzlGR1FJRnEzeDB0WXQ5VTkzZjhXU05fT1JOaTFGNlRpcjNPQ1plejZETkFCT1pQbkc1dUNCNGRvVUZ5dlNRRU9XWGFFaXZPUFFGZ09mR00xM1NBUXhObE94dWhQbWd2YUc3SGpUTmpOM2c",
+    "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHNnZDlkNF9SaXp5ZFprWkh4bnl0aFNZRjZ1NnV5d25CeUZ1Rk9mODJHQ1hKeTMtS2JtUkg1M2k1dmQ5ZzdQYjV6LVNaaEZaRFBFNG9fbWR6dU1uTEdKOEhISDhXLUlVS3JPVnQ3dWFxS3ladi1XMTYwUTQ3R29JWmp3Rml3dGdPX3ZLbHI4bDI5R3p6SGc",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOERBTU1HSVlYc2FLR1VTcl9aRGlhcjFqdEVmWlpHUkZTamp2SENBZUNTMFFjb01XdVZhX1c4WUQwa2pJZWZ4alRfUTY0WHJZTTJWOXJSQURSaTEzVmpwNS01QzR5RGNJT1N1ckdUckhwcmpEZDlFdjhFenRxNDRkc2NQRi1DNjZXZ2Fld0JrSVVYdw",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTNtc3dRRW9UOVlXbWYyYlVDQmhHeldPT1N4NklSaVVzTDJCdF9rNXhnUmk0QVdsajBzbFd3b0I3R3UtbzJja3FXQ3lIMlF3YnZTaG5zMHZqUXIwSjJpc2lKUnpoS0ExQ1UwRzQwSVFIMHhEQVFKZ1lnbFdWR3lxc2JIMmNMNjc5QUxMS195a1d2YXVMOV9lcTlB"
   ]
 }
