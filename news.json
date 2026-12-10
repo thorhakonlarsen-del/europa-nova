@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-07T19:00:55.264Z",
+  "updated": "2026-12-10T22:22:09.892Z",
   "items": [
+    {
+      "date": "2026-11-20",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Telia joins European consortium to develop sovereign AI Gigafactory across Nordic and Baltic region - Intelligent CIO",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHl4dnFBa3lWZVVFbzZpNzZOY3ZnR256S1d3bUIybXRMVXlLeGZxVGZpcnNpY0g1bG5RbnNQTVR0VFBrekFkMDBPSHdDLUZ2clpRUXlnUHU2dVJLWHdmbTlEMVFGbUhVQTBrM0pxS2ZzOFFRQ1pCeGhFb2V2dU5OcHlNTmZIaTgteG9xd3VaYkFlQ20wc0FDYUlyVGc4UEVqeV84ejdmY3UxZDdPQWlwcFhEME83cE1sUGFsVWRfYlpGeE93WFR3NV93NFU3dnJmWXk2enBwTjRKR2hSc2c?oc=5",
+      "commentary": "A Nordic-Baltic consortium taking shape around an AI gigafactory, with a regional telecommunications operator among its members, places compute capacity where Europe's cheap, low-carbon power and cool climate already concentrate data centre investment. The involvement of a network operator rather than only chip or cloud vendors suggests the connectivity layer is being treated as part of the sovereignty question, not merely the silicon. For a treaty-based model such as Europa Nova, the gigafactory route shows both the promise and the limit of the consortium approach: it assembles capital and sites, but leaves open who governs the resulting capacity and on what terms non-host states can access it. Whether these facilities become shared European infrastructure or nationally captured assets will depend on governance arrangements settled well before the first racks are energised."
+    },
+    {
+      "date": "2026-12-09",
+      "source": "ECB",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "commentary": "An ECB Executive Board member addressing bank resilience in the context of AI signals that supervisory thinking is moving from AI as a productivity question to AI as an operational and systemic exposure. Where euro area banks build critical functions on models and cloud services supplied from outside Europe, concentration risk and jurisdictional risk become supervisory matters rather than abstract sovereignty debates. Pairing AI with cryptographic risk is notable, since both concern dependencies whose failure modes are correlated across the financial system and largely outside European control. Supervisory expectations framed this way could do more to shift demand towards European providers than industrial subsidy alone."
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Bull Unveils Upgraded Sovereign Data and AI Platform for Europe’s Most Critical Organizations - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjNIdks3bVQ0TWdBaXhLS1JCMm8zUHdONjBiYjVleW9ucnhHbEpPMW0xQ0hEdlBkY1E5UXU1VWppLWtWdWh0SDd3aWYxVGxYa3dQUWJoQUZpVkkyVnBlUEg2YXp6YmdSMlVNOU9JeFl4bTFNamd5Zy11cGc2RVNJa1pMVzc5bEMzSHJYT0JYZ25TUUY5dldOQVZHcE1qUXV2X1Jmam5kSUpXcTdybDY4bTVTMmkxUUplXzRCdVVka0NMdDRRM29YWFZiTzlnWTlvTXNacGVpSWNuQQ?oc=5",
+      "commentary": "Bull's refreshed sovereign data and AI platform, pitched at Europe's most critical organisations, reflects a supply side forming around public-sector buyers who cannot accept extraterritorial legal exposure in their core systems. The commercial signal matters more than the product detail: vendors now judge that sovereignty claims are a purchasing criterion rather than a marketing flourish. The open question is whether such platforms reach the frontier model layer or remain confined to data handling and orchestration atop foreign-trained weights. Credible European autonomy will require the model layer to be sovereign too, which is precisely where consortium-built compute and public financing must connect to national procurement."
+    },
     {
       "date": "2026-12-04",
       "source": "Google News — sovereign AI Europe",
@@ -147,27 +168,6 @@
       "title": "Armada and Johnson Controls Launch Galleon Forge Two in Dublin, Bringing Sovereign AI Infrastructure Production to Europe",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPa3Z1MENxSFpmMWd2dEN5LUN0Y2I1QnZGX0g5cHc5d18yNW1OTDQ0M0xKQXZKNXgyREJUQ2wyQUhJZ3Z0QlZzU3lLMWJnNlBrMks2S3VzaEY5Y25NcTR2eDRzR05Fd2p0NnNSQVN5WFVHclNydlVDR1VyXzlMMkQ4eW9uWmhKbXhYOTlOM2RPaHJpYTk1VWFSSURVY1IyMEhiMm9sOUtGOFMtakNXcVJOZ2FUY21CZTNLVmxjMUduZ0xXek1teWh6Y2g2TlItVE0xTmt3ZFVON0tzLUt0eWpRTnkyNkhwalI3YVdmNHNLRElFaG1RVEdLUmZCQ2pXRDZVODRKbk05VlZRT1BPVVFydFM3OUlBWTZUMlI5btIBogJBVV95cUxQaEN3RFpLRXhFTDJQQTNKNDJfemdFSlZMX0hSTzNvWUJ6SWtLQTR0MHF4OGhFR3FuUGxfSEZJdXhHUkxNVXlVZWs1bURLUVpfSjdVWGFyWUlMdHc1TkRjekx3NDZRMEV6QU5HalVLdjhFOUE4MVR1amxya0xmRTFpWWt3QkpQZFN5cTdpdlg1ZmppY1ZCWkJvVDUwRG9CRGlBc0VSZ21OdmhlYmIydVM1X1BrWjlCdnZkU3cwOUlxd2ZxbFBmUGVXd0hyeVFkYmRTTWJBNGUwR0M5NWJLcDl5NmdLcWlpM09xemRZcVloWGlaaHh2TXV5VjdsMTVrTU5JTHVBNkVEVWdJV2NzampqMmdqTDhNakZCYjI3bFF2WDBUUQ",
       "commentary": "Siting production of modular AI infrastructure in Dublin shifts part of the data-centre supply chain onto European soil rather than merely siting the racks here. The distinction is material for sovereignty arguments: owning the assembly and integration layer gives Europe leverage over deployment timelines even while accelerators themselves remain imported. Equally, the venture is driven by non-European corporate sponsors, which illustrates how readily the sovereignty label attaches to foreign-controlled capacity operating within EU jurisdiction. The policy question ahead is whether Europe defines sovereign infrastructure by location and legal control or by ownership of the underlying technology stack, because the two tests will diverge sharply as build-out accelerates."
-    },
-    {
-      "date": "2026-11-06",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Sovereign AI: Why European companies want to keep their data out of Big Tech’s hands - EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXpmWkFOR2dnYllPNWR1ck9YWmhaN2xXUnU2cXUzMW9KcXN5VXgtLVBjdTV2WWhObkZIQk12ZldLSnU3MVdBNWR1MmY5TUN0VkNxQ1FtUWJhWmg0cmdUTFpac2xTel80TThUNzRYdTBIRGVkWGlMajUxRHY3UWpPclBVU1Zhb1h5SVJ2enVRSGpmdmp6Wk5lSmV3OVh6eW5uV1diY1FzRFNpUTlIelhwUlZjR2ozMEoxRXdQUGkwc3JNSkd1UDlfLXdmVGtHUUdCQUHSAeYBQVVfeXFMUGJCSmVEcE5tbGQ1aWp2ZVl4V2xtTDE1Z1d2MnlQNHhlRDhSLVlxMzVyaVd3bXpPQ05VSjRKSXJQUlA3alFuNlRxNVBLNkcwMERwdTQ5cXJ2ODh1MHEwRi01YnZoNW5qUjctWVh5dkhYTkJIeTIxNHJuYXYyQmR2TGhZblhHZVlGcF9najVjblRQczVZSmJ4UkFyc2ZFdjVtS1J0MkgtVHZIY0VSUDVmOV9lYzdXUmRPbTVtdHM0Q25WX0ZQQ0QyWWRLVVQxenhseVpUZGU1SmF4X0ZnWVJWRmlDbTJERXc?oc=5",
-      "commentary": "Reporting on European firms seeking to keep corporate data outside the large non-European cloud and model providers signals that sovereignty concerns have migrated from ministries to procurement departments. Demand-side pressure of this kind matters more than declaratory policy, because it creates a commercial market that European providers can actually serve rather than a subsidy queue. The limiting factor remains supply: without domestically controlled frontier models and the compute to train them, data residency becomes a legal wrapper around foreign capability. Whether this corporate appetite converts into durable European alternatives depends on whether a credible public-interest developer emerges to anchor the stack above the infrastructure layer."
-    },
-    {
-      "date": "2026-10-21",
-      "source": "Google News — sovereign AI Europe",
-      "title": "IREN to Advance Europe’s Sovereign AI Ambitions with 300MW Spanish Campus - GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVTNTZ0hUYWpxN1A0a2JWYXhBX1RYTHA0QkxZdWgwU1BRdmViZm4tZjdEUm5IWFRuekZPRVpmbzh6T1ZySkZmWkJxWWx3dXVod3hZUUJDR3ZIYUg3WHVkOFBiMElPalB3Z2VMRnJwaURmWUllU3dGSFVIRXdRZkN0VG5ZRnZXUGJtemVYYXB2ZlotWXFKcnFQWHJ2YWdmNldjTGpUSmhoS01EbVdoQVhlQ0d1UGU3TkVjRl9HU0JkWjdmWkJXR1djTTg3aW80RGRMV3QzM204UkpJczdLc0E?oc=5",
-      "commentary": "A 300MW campus in Spain adds meaningful AI-capable capacity on European soil, and confirms that Iberian power availability is becoming a decisive input into where European training and inference workloads physically sit. The sovereignty question, however, turns on ownership and control rather than geography: capacity built and operated by a non-European listed company located in Europe is a dependency relocated, not removed. Similar dynamics already shape the Nordic picture, where abundant low-carbon power attracts external operators faster than it builds domestic capability. The policy test ahead is whether Europe secures governance rights and guaranteed allocation over such sites, or merely hosts them."
-    },
-    {
-      "date": "2026-11-03",
-      "source": "Google News — European AI compute",
-      "title": "EU leaders to debate AI sovereignty and safety at informal summit in Dublin - INSIGHT EU MONITORING",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRW1keUd3RDQybnVjWmlQbEdZQms2cU5ua3FwQ3Z4MDg0aWJsUDdDallqY1cwdERVamxXQXhoOFpzVi1mVzktMlJTeWlqdzIybkVweVAzZnkzUklkRHJraE9SLUhBdS10Y0FJVHpodkFFSlFIanlOTlZCYXZZRkc0emRpYS1zNkhzazlxa2M4QUpORG5PVmVVRUdVMXMtX182OGh6Q01jSGlLUUl6SDRZSVd5Yld3eXh0dDBZS1pzc3ptbWhOMXFMeHBMa3lJZkE2Q3RsS0V4dmliQQ?oc=5",
-      "commentary": "Placing AI sovereignty and safety on the agenda of an informal European Council meeting moves the question out of the Commission's digital portfolio and into the hands of heads of state and government, where budgetary and treaty-level decisions are actually made. Informal summits produce no binding conclusions, but they set the terms on which later funding and legislative packages are negotiated, and they reveal which capitals are prepared to pay for capability rather than regulation alone. The pairing of sovereignty with safety in the same discussion matters, because it suggests leaders are not yet treating the two as a trade-off. Whether this translates into an institutional vehicle with its own balance sheet, rather than another coordination mechanism layered over national programmes, is the test to watch in the months after Dublin."
     }
   ],
   "seen": [
@@ -447,6 +447,10 @@
     "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHNnZDlkNF9SaXp5ZFprWkh4bnl0aFNZRjZ1NnV5d25CeUZ1Rk9mODJHQ1hKeTMtS2JtUkg1M2k1dmQ5ZzdQYjV6LVNaaEZaRFBFNG9fbWR6dU1uTEdKOEhISDhXLUlVS3JPVnQ3dWFxS3ladi1XMTYwUTQ3R29JWmp3Rml3dGdPX3ZLbHI4bDI5R3p6SGc",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOERBTU1HSVlYc2FLR1VTcl9aRGlhcjFqdEVmWlpHUkZTamp2SENBZUNTMFFjb01XdVZhX1c4WUQwa2pJZWZ4alRfUTY0WHJZTTJWOXJSQURSaTEzVmpwNS01QzR5RGNJT1N1ckdUckhwcmpEZDlFdjhFenRxNDRkc2NQRi1DNjZXZ2Fld0JrSVVYdw",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTNtc3dRRW9UOVlXbWYyYlVDQmhHeldPT1N4NklSaVVzTDJCdF9rNXhnUmk0QVdsajBzbFd3b0I3R3UtbzJja3FXQ3lIMlF3YnZTaG5zMHZqUXIwSjJpc2lKUnpoS0ExQ1UwRzQwSVFIMHhEQVFKZ1lnbFdWR3lxc2JIMmNMNjc5QUxMS195a1d2YXVMOV9lcTlB"
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTNtc3dRRW9UOVlXbWYyYlVDQmhHeldPT1N4NklSaVVzTDJCdF9rNXhnUmk0QVdsajBzbFd3b0I3R3UtbzJja3FXQ3lIMlF3YnZTaG5zMHZqUXIwSjJpc2lKUnpoS0ExQ1UwRzQwSVFIMHhEQVFKZ1lnbFdWR3lxc2JIMmNMNjc5QUxMS195a1d2YXVMOV9lcTlB",
+    "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+    "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjNIdks3bVQ0TWdBaXhLS1JCMm8zUHdONjBiYjVleW9ucnhHbEpPMW0xQ0hEdlBkY1E5UXU1VWppLWtWdWh0SDd3aWYxVGxYa3dQUWJoQUZpVkkyVnBlUEg2YXp6YmdSMlVNOU9JeFl4bTFNamd5Zy11cGc2RVNJa1pMVzc5bEMzSHJYT0JYZ25TUUY5dldOQVZHcE1qUXV2X1Jmam5kSUpXcTdybDY4bTVTMmkxUUplXzRCdVVka0NMdDRRM29YWFZiTzlnWTlvTXNacGVpSWNuQQ",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHl4dnFBa3lWZVVFbzZpNzZOY3ZnR256S1d3bUIybXRMVXlLeGZxVGZpcnNpY0g1bG5RbnNQTVR0VFBrekFkMDBPSHdDLUZ2clpRUXlnUHU2dVJLWHdmbTlEMVFGbUhVQTBrM0pxS2ZzOFFRQ1pCeGhFb2V2dU5OcHlNTmZIaTgteG9xd3VaYkFlQ20wc0FDYUlyVGc4UEVqeV84ejdmY3UxZDdPQWlwcFhEME83cE1sUGFsVWRfYlpGeE93WFR3NV93NFU3dnJmWXk2enBwTjRKR2hSc2c"
   ]
 }
