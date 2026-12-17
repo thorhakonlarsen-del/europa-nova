@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-15T01:19:46.777Z",
+  "updated": "2026-12-17T12:48:45.254Z",
   "items": [
+    {
+      "date": "2026-11-28",
+      "source": "Google News — European AI compute",
+      "title": "Europe's AI sovereignty push faces commercial hurdles - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQW1BRDJYRjFCWlJmMTNlZHRoWlNRcmpoMDBrMEtGRTZEc0d5dnlKM0stMl9vSFZNbXNRS2Z2ZEl1MXh5U0h6TmJiZ0FvUVc3SlNzMk1PczFlcVpVdTBwbjVsQno5UFNwMElIb1NOOXgxd0tSR3BYbUVxZGNqb0R0LS1OcjIyM1BSNUUxdnNHZkJhcnl5dEF2Mm02VkVFV25Zc1cxVWRuYy1LWnV6RFpVdTMtamhwSzBzVDhlWmJYSmlNVWNlQW9la1ZBUDlpSGp0Tm5CLTVRWTTSAd4BQVVfeXFMT1lKSHJBTjJZdklRbkJOODR6Rmt0cDRBQTh2WVJDSnZFWnZ0RjFITlFPTmFtZ2tDZDRqTlJGVlRGRGhnd3ZGT3pZNU1oRl9yLVJSdnFCYkFaWGhzcDY5MUUzSzdNMjR4amJWbWhvR2NVN0dubV9qVUlqUWt1bFRDZTlyZklmSVFCZ1VaSmRRSkNNWThfMWI2TWphUnNtZVZFamdHak1JLXBBamdfSjg3Vklvc2U3VVhJeUVsMXZKTkEzVXdieHAwTkNiaUl5M1V1MTNTWHkwbnl0NGpmRmVR?oc=5",
+      "commentary": "Trade coverage of European sovereign AI infrastructure is now turning from announcement to interrogation, asking whether the commercial case for domestically controlled compute holds once hyperscaler pricing and utilisation rates are taken into account. The question matters because sovereignty arguments that rest on security and jurisdiction alone will not survive procurement decisions made on cost per token. Europe's weakness is not the absence of declared ambition but the absence of a demand-side anchor large and durable enough to underwrite capacity that cannot initially compete on price. Treaty-based structures with committed multi-year funding exist precisely to absorb the commercial gap that private operators cannot, and the viability debate will increasingly push policymakers towards that model."
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Google News — sovereign AI Europe",
+      "title": "OpenNebula Systems and ASUS Collaborate to Advance Sovereign AI Infrastructures in Europe - The Courier-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2lja1ItOE9tdk9qdHU4OGhtdE95RThNaVllU2NOZENsNGVyYlR6ZnFRUW1sVE1ON0JmbGw2TnRxN0NYeW92YlJRRXpoakNWd3U2R0E2Y0x5NFZuR19KaXgzcVZ1MnV0ajRHT0F5UTNxSXE4aHRoc3FjZDZvdGFrbjY1b1dfems5UkttZXRLWWIwakxxUGU2TmRKUzFxbG5JOTR3d3oyQUhkNnBlZW5FOFhLbFVKRGVPNUtadjBKNWItZG05Q1ZLc0FPNjI0R05DWFFyMkV6MlJjbGJ6dDBOVmlCOA?oc=5",
+      "commentary": "A European open-source cloud management vendor pairing with a Taiwanese hardware maker to build sovereign AI infrastructure illustrates the realistic shape of autonomy in the near term: European control of the orchestration and software layer sitting atop imported silicon and systems. Such partnerships genuinely reduce exposure at the level of jurisdiction, operational control and data governance, which is where most regulatory risk currently sits. They do not address the deeper dependency, which is the accelerator supply chain and the frontier models trained on it. Expect the sovereign label to be contested as more of these stack-partial arrangements emerge, and for policy to eventually require clarity about which layers are actually European."
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Europe’s Next Phase of AI Investment - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUpScUszc1IwRDgyNV9xVTlFajBaOEtyYUF0Z0pLMENQRV9RdVJOUFZlVjdYMXFkbkoyQ1JaejJuWmxfVnUyaFFaeTFtMjNMRHVfcF9ucnlELUU1a3p1aGFhZUs0R0o4N1cyWnRRN211b05CWmI5aE9oWldlS1Nhd0l6b0NaaXcwaE14Z0ZIdERHMHltcnZ2ZFZwbWdnZw?oc=5",
+      "commentary": "Sell-side analysis framing a next phase of European AI investment signals that capital markets now treat the continent's build-out as an investable theme rather than a policy aspiration. Private capital flowing towards European compute and AI infrastructure is welcome, but it will follow returns, which tends to favour inference capacity serving existing demand over the loss-making frontier training runs that determine who sets model capability. Public instruments, including sovereign wealth capital with long horizons, are better suited to the latter because they can tolerate returns measured in strategic position rather than quarterly yield. The division of labour between private and sovereign money is the design question Europe has yet to answer explicitly."
+    },
     {
       "date": "2026-11-20",
       "source": "Google News — sovereign AI Europe",
@@ -147,27 +168,6 @@
       "title": "Telia joins European technology leaders in forming AI Gigafactory Northern consortium to build trusted, sustainable AI infrastructure - Cision News",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRW1tVjhyRE9fMk5MQXNBWUxPMG92bWVCOFFjYVlpMHJIczJ4XzVTaEZhandRajlzbVE1R2MxYkZySE9obDNSWm1FODdvcTNpY3FBb2xPbF9haExRdF9TMjRuZmR1WHd2MGFsRVl5Ui1JRXpBTWVjWXBGN0k3UmwyYnhNcmJYRHF2Q3V3VUpzOTRwU18zOUFkRkNxQjhfcFNvNHRkU2tqLWRDb0pBM1RzUDg0MF9zVnNyVnQ1MWJmODZyZDFhWGZGWXg1THl5a081VDhaamxuOVJZTUduT3F4NGFDRQ?oc=5",
       "commentary": "Formation of a Northern AI Gigafactory consortium with Telia among its backers places Nordic connectivity and energy assets at the centre of the EU's gigafactory programme, which is precisely where abundant low-carbon power and cool climate give Europe a structural advantage over competing siting decisions. Telecoms operators joining as consortium members matters because network and colocation capacity, not just accelerators, determine whether sovereign compute is usable by European firms at scale. The harder test will be governance: who controls access, pricing and model-training priority once the facility is operating, and whether non-EU Nordic participation can be accommodated. Should these consortia consolidate rather than proliferate, they become the natural physical substrate for any treaty-based European frontier laboratory."
-    },
-    {
-      "date": "2026-11-11",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Armada and Johnson Controls launch Galleon Forge Two in Dublin, bringing sovereign AI infrastructure production to Europe",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNE94MWlENjlySXlBNm9LN3VaQVRtSnF0Z18zWjI4cUhjbzJtTmxobnppc0c5QW9ZMk9WWGdrMWFYd1R3dHo0cXU0YWlBZEhSM2RzdTJFZWVvQ01UVmJwal9Rc1ljeXVwTThZV3Z6SmFRQTZ3UV9VcEVIQ2JfSVpIeUtmdy0zTjl2WDhLRGZ6VkROMHVrbEhHbFlNYlNWUDVMNmlKa001bmh1RmFrbFRXVlUxcTNGNjB5SEtDOUluenVGNVJpZVFETkNhVFVnTUdtQkh1bA?oc=5",
-      "commentary": "Siting production of modular AI infrastructure in Dublin shifts part of the data-centre supply chain onto European soil, addressing a dependency that sits upstream of the compute debate and is usually ignored in favour of chip counts. Manufacturing capability for enclosures, cooling and power systems is slower to relocate than software, so a European production base has durable value even as accelerator supply remains American. The sovereignty claim nonetheless rests on corporate ownership structures that are not European, which is the recurring ambiguity in how the term is now marketed. Procurement rules attached to EU-funded facilities will decide whether such plants genuinely reduce external leverage or merely localise assembly."
-    },
-    {
-      "date": "2026-11-11",
-      "source": "Google News — European AI compute",
-      "title": "Dublin Summits Put Europe’s Security and AI Sovereignty to the Test",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5X3NTaEFWSGR0U0p3V0k0YkVvd0xSZ1R4THVndERXOExlRGNQMUoyQVFtNDZiRi15N2Z4b0p6SENyVllZbG51OGhDNkdMR3NZZWJNRE1vZFkwMWFaOEJBaG9QLXFPUVFSNnI4N0pqQzBFTmRr?oc=5",
-      "commentary": "Dublin is hosting summitry that explicitly links European security with AI sovereignty, a framing that has migrated from think-tank papers into the formal agenda of member-state gatherings. The pairing matters because defence and AI capability draw on the same scarce inputs — compute, chips, cleared talent and trusted supply chains — and Europe currently imports most of them. Summit-level attention tends to produce declaratory language faster than institutional machinery, so the test will be whether anything emerges with a budget line and a legal basis rather than a communiqué. Watch whether such meetings begin converging on a permanent vehicle for pooled frontier capability, since ad hoc ministerial formats have historically failed to sustain capital-intensive European technology programmes."
-    },
-    {
-      "date": "2026-11-11",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Armada and Johnson Controls Launch Galleon Forge Two in Dublin, Bringing Sovereign AI Infrastructure Production to Europe",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPa3Z1MENxSFpmMWd2dEN5LUN0Y2I1QnZGX0g5cHc5d18yNW1OTDQ0M0xKQXZKNXgyREJUQ2wyQUhJZ3Z0QlZzU3lLMWJnNlBrMks2S3VzaEY5Y25NcTR2eDRzR05Fd2p0NnNSQVN5WFVHclNydlVDR1VyXzlMMkQ4eW9uWmhKbXhYOTlOM2RPaHJpYTk1VWFSSURVY1IyMEhiMm9sOUtGOFMtakNXcVJOZ2FUY21CZTNLVmxjMUduZ0xXek1teWh6Y2g2TlItVE0xTmt3ZFVON0tzLUt0eWpRTnkyNkhwalI3YVdmNHNLRElFaG1RVEdLUmZCQ2pXRDZVODRKbk05VlZRT1BPVVFydFM3OUlBWTZUMlI5btIBogJBVV95cUxQaEN3RFpLRXhFTDJQQTNKNDJfemdFSlZMX0hSTzNvWUJ6SWtLQTR0MHF4OGhFR3FuUGxfSEZJdXhHUkxNVXlVZWs1bURLUVpfSjdVWGFyWUlMdHc1TkRjekx3NDZRMEV6QU5HalVLdjhFOUE4MVR1amxya0xmRTFpWWt3QkpQZFN5cTdpdlg1ZmppY1ZCWkJvVDUwRG9CRGlBc0VSZ21OdmhlYmIydVM1X1BrWjlCdnZkU3cwOUlxd2ZxbFBmUGVXd0hyeVFkYmRTTWJBNGUwR0M5NWJLcDl5NmdLcWlpM09xemRZcVloWGlaaHh2TXV5VjdsMTVrTU5JTHVBNkVEVWdJV2NzampqMmdqTDhNakZCYjI3bFF2WDBUUQ",
-      "commentary": "Siting production of modular AI infrastructure in Dublin shifts part of the data-centre supply chain onto European soil rather than merely siting the racks here. The distinction is material for sovereignty arguments: owning the assembly and integration layer gives Europe leverage over deployment timelines even while accelerators themselves remain imported. Equally, the venture is driven by non-European corporate sponsors, which illustrates how readily the sovereignty label attaches to foreign-controlled capacity operating within EU jurisdiction. The policy question ahead is whether Europe defines sovereign infrastructure by location and legal control or by ownership of the underlying technology stack, because the two tests will diverge sharply as build-out accelerates."
     }
   ],
   "seen": [
@@ -451,6 +451,10 @@
     "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
     "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjNIdks3bVQ0TWdBaXhLS1JCMm8zUHdONjBiYjVleW9ucnhHbEpPMW0xQ0hEdlBkY1E5UXU1VWppLWtWdWh0SDd3aWYxVGxYa3dQUWJoQUZpVkkyVnBlUEg2YXp6YmdSMlVNOU9JeFl4bTFNamd5Zy11cGc2RVNJa1pMVzc5bEMzSHJYT0JYZ25TUUY5dldOQVZHcE1qUXV2X1Jmam5kSUpXcTdybDY4bTVTMmkxUUplXzRCdVVka0NMdDRRM29YWFZiTzlnWTlvTXNacGVpSWNuQQ",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHl4dnFBa3lWZVVFbzZpNzZOY3ZnR256S1d3bUIybXRMVXlLeGZxVGZpcnNpY0g1bG5RbnNQTVR0VFBrekFkMDBPSHdDLUZ2clpRUXlnUHU2dVJLWHdmbTlEMVFGbUhVQTBrM0pxS2ZzOFFRQ1pCeGhFb2V2dU5OcHlNTmZIaTgteG9xd3VaYkFlQ20wc0FDYUlyVGc4UEVqeV84ejdmY3UxZDdPQWlwcFhEME83cE1sUGFsVWRfYlpGeE93WFR3NV93NFU3dnJmWXk2enBwTjRKR2hSc2c"
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHl4dnFBa3lWZVVFbzZpNzZOY3ZnR256S1d3bUIybXRMVXlLeGZxVGZpcnNpY0g1bG5RbnNQTVR0VFBrekFkMDBPSHdDLUZ2clpRUXlnUHU2dVJLWHdmbTlEMVFGbUhVQTBrM0pxS2ZzOFFRQ1pCeGhFb2V2dU5OcHlNTmZIaTgteG9xd3VaYkFlQ20wc0FDYUlyVGc4UEVqeV84ejdmY3UxZDdPQWlwcFhEME83cE1sUGFsVWRfYlpGeE93WFR3NV93NFU3dnJmWXk2enBwTjRKR2hSc2c",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUpScUszc1IwRDgyNV9xVTlFajBaOEtyYUF0Z0pLMENQRV9RdVJOUFZlVjdYMXFkbkoyQ1JaejJuWmxfVnUyaFFaeTFtMjNMRHVfcF9ucnlELUU1a3p1aGFhZUs0R0o4N1cyWnRRN211b05CWmI5aE9oWldlS1Nhd0l6b0NaaXcwaE14Z0ZIdERHMHltcnZ2ZFZwbWdnZw",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2lja1ItOE9tdk9qdHU4OGhtdE95RThNaVllU2NOZENsNGVyYlR6ZnFRUW1sVE1ON0JmbGw2TnRxN0NYeW92YlJRRXpoakNWd3U2R0E2Y0x5NFZuR19KaXgzcVZ1MnV0ajRHT0F5UTNxSXE4aHRoc3FjZDZvdGFrbjY1b1dfems5UkttZXRLWWIwakxxUGU2TmRKUzFxbG5JOTR3d3oyQUhkNnBlZW5FOFhLbFVKRGVPNUtadjBKNWItZG05Q1ZLc0FPNjI0R05DWFFyMkV6MlJjbGJ6dDBOVmlCOA",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE84SUNXYzdSUFdPaFM4VFQtR2Fwc0p4aDdzTlZCbGJWMzV4QlNFYTZTTjV3czdpUnY0VDVfMGVidy05THdQbUp2T00wY1c1QldMVjE4TnFKdnRGTEQ2V3pONjZ5SmFEMllrSE5QQ1hiUnpUazRMeEE",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQW1BRDJYRjFCWlJmMTNlZHRoWlNRcmpoMDBrMEtGRTZEc0d5dnlKM0stMl9vSFZNbXNRS2Z2ZEl1MXh5U0h6TmJiZ0FvUVc3SlNzMk1PczFlcVpVdTBwbjVsQno5UFNwMElIb1NOOXgxd0tSR3BYbUVxZGNqb0R0LS1OcjIyM1BSNUUxdnNHZkJhcnl5dEF2Mm02VkVFV25Zc1cxVWRuYy1LWnV6RFpVdTMtamhwSzBzVDhlWmJYSmlNVWNlQW9la1ZBUDlpSGp0Tm5CLTVRWTTSAd4BQVVfeXFMT1lKSHJBTjJZdklRbkJOODR6Rmt0cDRBQTh2WVJDSnZFWnZ0RjFITlFPTmFtZ2tDZDRqTlJGVlRGRGhnd3ZGT3pZNU1oRl9yLVJSdnFCYkFaWGhzcDY5MUUzSzdNMjR4amJWbWhvR2NVN0dubV9qVUlqUWt1bFRDZTlyZklmSVFCZ1VaSmRRSkNNWThfMWI2TWphUnNtZVZFamdHak1JLXBBamdfSjg3Vklvc2U3VVhJeUVsMXZKTkEzVXdieHAwTkNiaUl5M1V1MTNTWHkwbnl0NGpmRmVR"
   ]
 }
