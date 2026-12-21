@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-17T12:48:45.254Z",
+  "updated": "2026-12-21T14:53:14.223Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "source": "Google News — sovereign AI Europe",
+      "title": "European Countries Launch Public-Private Initiative for Sovereign AI Research",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtHZXRUSDBSSmdqbmZNTTFrd01faVJkMVQ3VjNDRjM4eWUzTEZuckVPWnZpX2x1aTdER2NZTEdpaklKYW15cHN5SXdmaFRmQi04SjVocGZMeDRMbU1PWlFva2tJdnJyNXpBQkVZcXdLODcwQmNFSURFZEl6enlkeVRYdndPdDY5MzVzXzhVOU8yRW96a0VIWVFpOWhaQURUTzlXZHM4eWFmRUNJSG82Ml9mVVBkZw?oc=5",
+      "commentary": "Several European countries have moved to establish a joint public-private vehicle for sovereign AI research, shifting the debate from national compute procurement towards shared institutional capacity for model development itself. Multi-country structures of this kind are the closest existing analogue to the CERN model that frontier AI would require, and their governance design — who contributes, who sets the research agenda, who owns the resulting weights — will matter more than the headline participation list. The risk is that a loose consortium reproduces the fragmentation it is meant to cure, with each member state optimising for domestic industrial returns rather than pooled frontier capability. Whether this initiative hardens into a treaty-grade institution or remains a coordination forum will be the clearest signal of Europe's seriousness over the coming year."
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Google News — sovereign AI Europe",
+      "title": "Deutsche Telekom, Bavaria plan sovereign AI gigafactory in Schweinfurt",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzNzeVlIWVk3V29oQ2l4NVJfUUZadXZGakktTXdUZ3h6cTZZd0NkUlFrUUkxWkQyUFlvMVRKZnJ1R19GQ0plWk1wUFRjNWVZQmNKOGx6YUdFcFpjMTJxZWduZktZWFRDcVIwVW5fazBBY0FqWm9WbXMyODNHUGJKUXBvY1pmNG9ZOHlCcGdiVk1vTU0xX3NwcG1pZ1gtSmxGbEZRZ2N3?oc=5",
+      "commentary": "A telecoms incumbent and a German federal state are jointly planning an AI gigafactory at Schweinfurt, placing sovereign compute capacity under a corporate-regional partnership rather than a European one. The arrangement illustrates how the EU's gigafactory ambition is being executed through national champions and Länder budgets, which delivers facilities quickly but leaves access rules and model-layer control in private hands. Hardware provenance and operating-stack dependencies remain the unresolved question: a data centre on German soil is not sovereign if its accelerators, software and support contracts are all extraterritorial. Europe will need to decide whether such sites become nodes in a pooled continental capability or a patchwork of separately governed national assets."
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Google News — European AI compute",
+      "title": "Europe’s AI Sovereignty Push: What US Technology Companies Need to Know",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFUzcnd2TFd3SnU0WklZdUtQalo3NzQ3UTVjMHdVMzFsdXA0ZXdQQTJ1WmNEelRRMzhJN0FoekthYUdCS3RzTU1fUkQzbzFLa3VLaDVRbkUxYURpR3BBclB5Tk1wTF9ubm1PUVQzcVQxRlI5cnJsU2taWkc1VS1EZFRTUGd1QQ?oc=5",
+      "commentary": "Legal advisers are now briefing American technology firms on how Europe's sovereignty agenda will reshape their compliance and localisation obligations, a sign that the policy has become commercially material rather than rhetorical. The predictable corporate response is adaptation at the margins — European regions, local entities, data residency guarantees — which satisfies the letter of sovereignty while leaving control of models, chips and corporate jurisdiction unchanged. That gap between operational localisation and genuine capability is precisely where European policy risks declaring victory too early. Measures that distinguish between hosting foreign systems and owning them will determine whether the sovereignty push produces leverage or merely a compliance industry."
+    },
     {
       "date": "2026-11-28",
       "source": "Google News — European AI compute",
@@ -147,27 +168,6 @@
       "title": "AI Gigafactory consortium targets large-scale sovereign AI infrastructure across Nordic and Baltic region - Innovation News Network",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVBaT2RyZFNmMHlfNC10MnBldDJJTzJPX09ZajNEUkJtelI2RXh5alQzMmxlSUlKNkVTbnh5TmpHX09iRk44b0o3QVhkbWZ5VDFxd2wtNFRFUFpacW5qMmxuSFBDbGVoaDRsUU9YcGpTYkpBMWwtd1J2VUZ0b2dfZ2lEaHI2UQ?oc=5",
       "commentary": "A consortium has formed to pursue large-scale AI gigafactory capacity across the Nordic and Baltic region, led by established telecoms and infrastructure players rather than by model developers. Siting frontier-scale compute in the north follows the logic of cheap low-carbon power and cooling, and it gives the Nordic-Baltic bloc a concrete stake in the EU's compute build-out rather than a purely consumptive role. The open question is governance: who allocates capacity, on what terms, and whether European research institutions and startups obtain guaranteed access or merely commercial queue positions. A gigafactory that ends up leased wholesale to non-European model providers would deliver energy exports in a new form rather than sovereign capability, and the access rules written now will determine which outcome arrives."
-    },
-    {
-      "date": "2026-11-16",
-      "source": "European Commission — Digital Strategy",
-      "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
-      "commentary": "The Commission's Apply AI Summit continues the pivot in Brussels from regulating AI to deploying it, with adoption across industry and the public sector as the stated objective. Adoption policy is not sovereignty-neutral, however: accelerating uptake while European frontier model capacity remains thin simply deepens the installed base of non-European systems inside European firms and administrations, and switching costs rise with every deployment. The sequencing matters, since procurement conditions and model-provenance requirements are far easier to impose before a public-sector estate is committed than after. Whether the Apply AI agenda is coupled to supply-side commitments on compute and model development will decide if uptake reinforces dependency or reduces it."
-    },
-    {
-      "date": "2026-11-14",
-      "source": "Google News — European AI compute",
-      "title": "EU leaders discuss AI sovereignty and Ukraine peace at informal Dublin summit",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPODcya0lsU2owRVVjdDl6d1FZY21jNEoycXVXd2lGdEk0QXQtdTZUOFhrS2hOMnlsaFBiOXVET2tWRUNhT1BoNVk0RDVoRHl1Y2t1dFRwdkp5aVFQazRfY1NSRFIyTE03S1BnOG9mdUpITWpobnFsTmVFWDY2RHZsd0hpRDJmdVpWSFNOc0dBQk5tWkFhM1dFVDRVVF8tcG54eFBhTzMzcXlqQmVTU1dEcHI1QXEyRUVRSHpKZDllNXhnemZUcWgxMkcyWGFuQnJoV3o5NHkyTDZ0eGwz?oc=5",
-      "commentary": "Heads of state and government took AI sovereignty and computing capacity into the informal European Council setting in Dublin, alongside Ukraine — a signal that compute dependency is now treated as a security question rather than an industrial-policy footnote. Informal summits produce no binding conclusions, but they set the frame within which the next Commission proposals on compute and cloud will be negotiated, and they determine whether member states accept pooled financing. The repeated pairing of sovereignty with safeguards suggests leaders are still trying to reconcile the AI Act's regulatory architecture with an industrial build-out agenda that depends on non-European hardware. Whether that reconciliation produces an institutional vehicle, rather than another round of coordinated national programmes, is the open question for 2027."
-    },
-    {
-      "date": "2026-11-16",
-      "source": "Google News — sovereign AI Europe",
-      "title": "Telia joins European technology leaders in forming AI Gigafactory Northern consortium to build trusted, sustainable AI infrastructure - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRW1tVjhyRE9fMk5MQXNBWUxPMG92bWVCOFFjYVlpMHJIczJ4XzVTaEZhandRajlzbVE1R2MxYkZySE9obDNSWm1FODdvcTNpY3FBb2xPbF9haExRdF9TMjRuZmR1WHd2MGFsRVl5Ui1JRXpBTWVjWXBGN0k3UmwyYnhNcmJYRHF2Q3V3VUpzOTRwU18zOUFkRkNxQjhfcFNvNHRkU2tqLWRDb0pBM1RzUDg0MF9zVnNyVnQ1MWJmODZyZDFhWGZGWXg1THl5a081VDhaamxuOVJZTUduT3F4NGFDRQ?oc=5",
-      "commentary": "Formation of a Northern AI Gigafactory consortium with Telia among its backers places Nordic connectivity and energy assets at the centre of the EU's gigafactory programme, which is precisely where abundant low-carbon power and cool climate give Europe a structural advantage over competing siting decisions. Telecoms operators joining as consortium members matters because network and colocation capacity, not just accelerators, determine whether sovereign compute is usable by European firms at scale. The harder test will be governance: who controls access, pricing and model-training priority once the facility is operating, and whether non-EU Nordic participation can be accommodated. Should these consortia consolidate rather than proliferate, they become the natural physical substrate for any treaty-based European frontier laboratory."
     }
   ],
   "seen": [
@@ -455,6 +455,19 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUpScUszc1IwRDgyNV9xVTlFajBaOEtyYUF0Z0pLMENQRV9RdVJOUFZlVjdYMXFkbkoyQ1JaejJuWmxfVnUyaFFaeTFtMjNMRHVfcF9ucnlELUU1a3p1aGFhZUs0R0o4N1cyWnRRN211b05CWmI5aE9oWldlS1Nhd0l6b0NaaXcwaE14Z0ZIdERHMHltcnZ2ZFZwbWdnZw",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2lja1ItOE9tdk9qdHU4OGhtdE95RThNaVllU2NOZENsNGVyYlR6ZnFRUW1sVE1ON0JmbGw2TnRxN0NYeW92YlJRRXpoakNWd3U2R0E2Y0x5NFZuR19KaXgzcVZ1MnV0ajRHT0F5UTNxSXE4aHRoc3FjZDZvdGFrbjY1b1dfems5UkttZXRLWWIwakxxUGU2TmRKUzFxbG5JOTR3d3oyQUhkNnBlZW5FOFhLbFVKRGVPNUtadjBKNWItZG05Q1ZLc0FPNjI0R05DWFFyMkV6MlJjbGJ6dDBOVmlCOA",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE84SUNXYzdSUFdPaFM4VFQtR2Fwc0p4aDdzTlZCbGJWMzV4QlNFYTZTTjV3czdpUnY0VDVfMGVidy05THdQbUp2T00wY1c1QldMVjE4TnFKdnRGTEQ2V3pONjZ5SmFEMllrSE5QQ1hiUnpUazRMeEE",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQW1BRDJYRjFCWlJmMTNlZHRoWlNRcmpoMDBrMEtGRTZEc0d5dnlKM0stMl9vSFZNbXNRS2Z2ZEl1MXh5U0h6TmJiZ0FvUVc3SlNzMk1PczFlcVpVdTBwbjVsQno5UFNwMElIb1NOOXgxd0tSR3BYbUVxZGNqb0R0LS1OcjIyM1BSNUUxdnNHZkJhcnl5dEF2Mm02VkVFV25Zc1cxVWRuYy1LWnV6RFpVdTMtamhwSzBzVDhlWmJYSmlNVWNlQW9la1ZBUDlpSGp0Tm5CLTVRWTTSAd4BQVVfeXFMT1lKSHJBTjJZdklRbkJOODR6Rmt0cDRBQTh2WVJDSnZFWnZ0RjFITlFPTmFtZ2tDZDRqTlJGVlRGRGhnd3ZGT3pZNU1oRl9yLVJSdnFCYkFaWGhzcDY5MUUzSzdNMjR4amJWbWhvR2NVN0dubV9qVUlqUWt1bFRDZTlyZklmSVFCZ1VaSmRRSkNNWThfMWI2TWphUnNtZVZFamdHak1JLXBBamdfSjg3Vklvc2U3VVhJeUVsMXZKTkEzVXdieHAwTkNiaUl5M1V1MTNTWHkwbnl0NGpmRmVR"
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQW1BRDJYRjFCWlJmMTNlZHRoWlNRcmpoMDBrMEtGRTZEc0d5dnlKM0stMl9vSFZNbXNRS2Z2ZEl1MXh5U0h6TmJiZ0FvUVc3SlNzMk1PczFlcVpVdTBwbjVsQno5UFNwMElIb1NOOXgxd0tSR3BYbUVxZGNqb0R0LS1OcjIyM1BSNUUxdnNHZkJhcnl5dEF2Mm02VkVFV25Zc1cxVWRuYy1LWnV6RFpVdTMtamhwSzBzVDhlWmJYSmlNVWNlQW9la1ZBUDlpSGp0Tm5CLTVRWTTSAd4BQVVfeXFMT1lKSHJBTjJZdklRbkJOODR6Rmt0cDRBQTh2WVJDSnZFWnZ0RjFITlFPTmFtZ2tDZDRqTlJGVlRGRGhnd3ZGT3pZNU1oRl9yLVJSdnFCYkFaWGhzcDY5MUUzSzdNMjR4amJWbWhvR2NVN0dubV9qVUlqUWt1bFRDZTlyZklmSVFCZ1VaSmRRSkNNWThfMWI2TWphUnNtZVZFamdHak1JLXBBamdfSjg3Vklvc2U3VVhJeUVsMXZKTkEzVXdieHAwTkNiaUl5M1V1MTNTWHkwbnl0NGpmRmVR",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzNzeVlIWVk3V29oQ2l4NVJfUUZadXZGakktTXdUZ3h6cTZZd0NkUlFrUUkxWkQyUFlvMVRKZnJ1R19GQ0plWk1wUFRjNWVZQmNKOGx6YUdFcFpjMTJxZWduZktZWFRDcVIwVW5fazBBY0FqWm9WbXMyODNHUGJKUXBvY1pmNG9ZOHlCcGdiVk1vTU0xX3NwcG1pZ1gtSmxGbEZRZ2N3",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZ1hVcmFneUYzS3lGWm1WQ0dyWjBiMHdLQUR1TFhPRWdrRmNPWEMxMHpDWk9kdWRoMjliZ3EwOVVjVG1ZYU1oSFRWRU5ZS0w0NGJ6SWw4bGV4eHBBc2VJTFRlZ0E",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pdjNLbllOdV9QZk5HaUphdklqWGE2dTF4eGE3NVFNU0FmNDZUa3dOSHN4bnpHcXBHV0ZHdW5YU3FZUVlMdjBNbGRKdG5UcVVnR0ZHd1hVSmZkSmlUZW1UTHd5MVQ",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RRF92X191MXVKcVpTWlczM0lNSklpY3dzSlRtZUpxREhYaGVTelhrZjZWUE9RbGRlUEpHRVlFQW84Y1pzNXljcUprdDRHUGRiTWQzWDVtYnAwRDJFTkZXQWF2RjQ",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHBRalpNLUtWVVZZanZBMFRTU043ZV9LTjBBeXNON3haYnNQVU5seW1LQ3ZxbWt2Y3B3dnZsOUVwWjM4NV9nUXAyeTU0NmthSUZpcXdlMWhzUGplRll2MDZkZU5hNkhKU3UwTm1NdW81NlBPLVRBR2Jid0hBNU5TMGpDNzJNR2Nrc21VSjBpREdld3FOc0pBNHc1ZFFZXzNBT2Z1eS1XMVU3aWxrUTZTY0JmZGgtUFZQZ2NfZ1BYYi1JYW5JbFdiTzY4Ulo1aTRac1IyRFpJejh4U0Rt",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFUzcnd2TFd3SnU0WklZdUtQalo3NzQ3UTVjMHdVMzFsdXA0ZXdQQTJ1WmNEelRRMzhJN0FoekthYUdCS3RzTU1fUkQzbzFLa3VLaDVRbkUxYURpR3BBclB5Tk1wTF9ubm1PUVQzcVQxRlI5cnJsU2taWkc1VS1EZFRTUGd1QQ",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkdGTkE3WlNHMHlib1JXTjNPV19YaF9qdC1LVXc0VENvc1pZM25IQTZ4dHBfLUc4QzdGSlpJM05uRjhDWWFNWWNQb1lrMXRLbHlrWkVKdkhpLUhQV3AyOXJzeThWNkU0VjhUTktKbXN0cUc5NnBWQTVaRThGVTFsdjl1U2stUQ",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNzBLTDhua1NfLVRFZkZ1QjY1dUFxTjU4bmNJb3BuS0FHVFFuQXJYQ2owQzRuZGVQTUFRaE9KT1owcjA2Z0RmVkk4R3FjMzl0R3hIWmdVMmdBR09FT0VxbTRCZFZZWm9uS2twNnMwYjQ2OGs1ZmtWZFJQX3Fhblg3dmxwNG1lcHVPVzZhM3JyR2ZNalhZY3RUdDBBMDRxS0RqZFNOY0RNQjJmbW5DSUx5UjVJMkd1RUI0OTMwRGRXZTNfWFo5NjFHM0gzcGNMYUo2cG11WjNB",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVTVaUVF4Z3JubjFLdm5ZV3hLcVRlZ292TXA3RDFTcmdVNFdXRWJtQTJIVG5NV1llV1pWVVRTMEJPWGNxTEJSZkJwOFBlb3VnZDhsLXRDN19LdWV6b2V6S3p2WFpWcVNsT3dRdmFGaEp3ZWw5V0J6Y0gwQWxSbHZCeFVBdWVSV3BqMzh3MGFhc211UWtwaEFrejBaVVFsSURFUE1IVlJFU2p4NEpOVlMtN25MUllUYjNXeGdKM2JWZnR5RDk1TlRnQ3plUUpIV0Jlb0tnS1BxOEY",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWmx0dm9pdlI5WUZ5QUJGQVlIWlQ2NG1MeDlPdWlNb0NtM3kyNVFQZEUwUkZUUGxxSHpXQUpkcWFORFZ0MFltYzVQMFlMcUI3WUhsSEphbHU3NXRET0Z6ejZ4WVJ4ZHlWRDFjSTczd21OU05sUlpWMnVGcmRXdTBiZmtBbVNVdzI4THZ6WEE1cVJCc3o0a1FhZXhDR1BMXzg1OGtYNGZyNEcyTUx0dEc0V1RWaTRoWHEtODMyM1BSODZYVEpESVdmelVJUk1JeWZhV2VYd1hOSGNVUQ",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0tpWEpJWUxNa3R3VjhMbmpzMmRvMUJ3LUVJVTJuaGk2YnN1ckNVVHI5M0oyZHZYQXlick5HbFNTNmg5d3VLN2J2YXVVRDB4S2tSQzRob0RVeTIyODhuN0FIUmVqbjZYS1lhQ2xSN2RxcWxPN09mMHp0TjM1TEtKdWIxc09VMG9UTl9qQ1JTTm4zZWxjV0t0OGNMVWdSR01kMFJVeU9obHpMNzEzb3dPNGxKaHA5TVhZbk8ySlZJZWhnejFGRk05QnlMUWQ0Q2ZLQ1RjQWFSdmJxUQ",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVY4ZlFpeWJRblhHT19xa1lwTVkycUlYTm5wM0JIOVpkX2Vtd1FJQUNMemVUVk42eTk1X2I3NHlBUlJ2dWV1VG1xNlZnM054VFlDTjNyNlh0VFh1MHl0dDNPWHg3MXN6QWw3Sks1LTFWMnVvSU8zN0g5bXNBc09ONzk3VmRVeGthY2FNNDdQRS1uUk1mdmFFWmRZdG9RVXVKRk4wM3FKc2lTS29IdmczNjBMNUpfcWhud0lyRGV6aTV0eVZkbzc0TVpyUjRCbHlfZ0E",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtHZXRUSDBSSmdqbmZNTTFrd01faVJkMVQ3VjNDRjM4eWUzTEZuckVPWnZpX2x1aTdER2NZTEdpaklKYW15cHN5SXdmaFRmQi04SjVocGZMeDRMbU1PWlFva2tJdnJyNXpBQkVZcXdLODcwQmNFSURFZEl6enlkeVRYdndPdDY5MzVzXzhVOU8yRW96a0VIWVFpOWhaQURUTzlXZHM4eWFmRUNJSG82Ml9mVVBkZw"
   ]
 }
