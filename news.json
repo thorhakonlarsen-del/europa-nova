@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T14:53:14.223Z",
+  "updated": "2026-12-24T13:39:37.280Z",
   "items": [
+    {
+      "date": "2026-12-15",
+      "source": "Google News — sovereign AI Europe",
+      "title": "OpenNebula Systems and ASUS Collaborate to Advance Sovereign AI Infrastructures in Europe - Wisconsin Farmer",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbzZwSnUyT3lhcFRCd2NOV2VDQWttbFlaLTRhcGxJY1g3c3hTbUZPbG9RbDVvejVZTDhvSVFSYnlYQjEwY0Y5QW1KXzZmMGd4anJudFpuWTE1U25lMTMzQnpRaERLam43a25DUTR0b2J0ZTZuNXNacE1nT3RXaVBTRDNDVEloLTdfMmZNSl8ydm1obFZVNE1USlpUNFUzakJVSGdLczVIMjlIaXFNbDFuOFo3ZmgwSzdIWUdYRkZOTS04SEVYQi1QMXJvcGJwX0Q2RVBVTmZrVjltQm8?oc=5",
+      "commentary": "A European cloud-management software vendor has tied itself to a non-European hardware manufacturer to build what both describe as sovereign AI infrastructure in Europe, which illustrates precisely where the continent's control over its own stack currently begins and ends. Sovereignty at the orchestration and data-governance layer is genuine and worth having, but it sits atop servers and accelerators designed and fabricated elsewhere, so the dependency is displaced rather than removed. Arrangements of this kind will multiply as procurement rules and the Cloud and AI Development Act push buyers towards European-controlled operating layers, and the risk is that the label outruns the substance. The harder question — whether Europe develops frontier models and the compute to train them, not merely the software that schedules someone else's chips — remains untouched by partnerships at this level."
+    },
     {
       "date": "2026-12-03",
       "source": "Google News — sovereign AI Europe",
@@ -161,13 +168,6 @@
       "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
       "commentary": "The ECB has placed AI valuations alongside fiscal imbalances and geoeconomic tensions at the centre of its financial stability outlook, which moves AI from an industrial-policy file to a prudential one. For Europe the exposure is doubly awkward: euro area investors and firms are financially exposed to a concentrated set of largely non-European AI companies while also depending on those same firms for operational capability, so a market correction would hit both portfolios and production. Supervisory attention of this kind tends to precede data collection and disclosure requirements, which would at least make the scale of the dependency measurable. The policy question that follows is whether Europe treats concentration risk purely as something to be disclosed, or as an argument for building domestic alternatives that reduce it at source."
-    },
-    {
-      "date": "2026-11-17",
-      "source": "Google News — sovereign AI Europe",
-      "title": "AI Gigafactory consortium targets large-scale sovereign AI infrastructure across Nordic and Baltic region - Innovation News Network",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVBaT2RyZFNmMHlfNC10MnBldDJJTzJPX09ZajNEUkJtelI2RXh5alQzMmxlSUlKNkVTbnh5TmpHX09iRk44b0o3QVhkbWZ5VDFxd2wtNFRFUFpacW5qMmxuSFBDbGVoaDRsUU9YcGpTYkpBMWwtd1J2VUZ0b2dfZ2lEaHI2UQ?oc=5",
-      "commentary": "A consortium has formed to pursue large-scale AI gigafactory capacity across the Nordic and Baltic region, led by established telecoms and infrastructure players rather than by model developers. Siting frontier-scale compute in the north follows the logic of cheap low-carbon power and cooling, and it gives the Nordic-Baltic bloc a concrete stake in the EU's compute build-out rather than a purely consumptive role. The open question is governance: who allocates capacity, on what terms, and whether European research institutions and startups obtain guaranteed access or merely commercial queue positions. A gigafactory that ends up leased wholesale to non-European model providers would deliver energy exports in a new form rather than sovereign capability, and the access rules written now will determine which outcome arrives."
     }
   ],
   "seen": [
@@ -468,6 +468,8 @@
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWmx0dm9pdlI5WUZ5QUJGQVlIWlQ2NG1MeDlPdWlNb0NtM3kyNVFQZEUwUkZUUGxxSHpXQUpkcWFORFZ0MFltYzVQMFlMcUI3WUhsSEphbHU3NXRET0Z6ejZ4WVJ4ZHlWRDFjSTczd21OU05sUlpWMnVGcmRXdTBiZmtBbVNVdzI4THZ6WEE1cVJCc3o0a1FhZXhDR1BMXzg1OGtYNGZyNEcyTUx0dEc0V1RWaTRoWHEtODMyM1BSODZYVEpESVdmelVJUk1JeWZhV2VYd1hOSGNVUQ",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0tpWEpJWUxNa3R3VjhMbmpzMmRvMUJ3LUVJVTJuaGk2YnN1ckNVVHI5M0oyZHZYQXlick5HbFNTNmg5d3VLN2J2YXVVRDB4S2tSQzRob0RVeTIyODhuN0FIUmVqbjZYS1lhQ2xSN2RxcWxPN09mMHp0TjM1TEtKdWIxc09VMG9UTl9qQ1JTTm4zZWxjV0t0OGNMVWdSR01kMFJVeU9obHpMNzEzb3dPNGxKaHA5TVhZbk8ySlZJZWhnejFGRk05QnlMUWQ0Q2ZLQ1RjQWFSdmJxUQ",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVY4ZlFpeWJRblhHT19xa1lwTVkycUlYTm5wM0JIOVpkX2Vtd1FJQUNMemVUVk42eTk1X2I3NHlBUlJ2dWV1VG1xNlZnM054VFlDTjNyNlh0VFh1MHl0dDNPWHg3MXN6QWw3Sks1LTFWMnVvSU8zN0g5bXNBc09ONzk3VmRVeGthY2FNNDdQRS1uUk1mdmFFWmRZdG9RVXVKRk4wM3FKc2lTS29IdmczNjBMNUpfcWhud0lyRGV6aTV0eVZkbzc0TVpyUjRCbHlfZ0E",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtHZXRUSDBSSmdqbmZNTTFrd01faVJkMVQ3VjNDRjM4eWUzTEZuckVPWnZpX2x1aTdER2NZTEdpaklKYW15cHN5SXdmaFRmQi04SjVocGZMeDRMbU1PWlFva2tJdnJyNXpBQkVZcXdLODcwQmNFSURFZEl6enlkeVRYdndPdDY5MzVzXzhVOU8yRW96a0VIWVFpOWhaQURUTzlXZHM4eWFmRUNJSG82Ml9mVVBkZw"
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtHZXRUSDBSSmdqbmZNTTFrd01faVJkMVQ3VjNDRjM4eWUzTEZuckVPWnZpX2x1aTdER2NZTEdpaklKYW15cHN5SXdmaFRmQi04SjVocGZMeDRMbU1PWlFva2tJdnJyNXpBQkVZcXdLODcwQmNFSURFZEl6enlkeVRYdndPdDY5MzVzXzhVOU8yRW96a0VIWVFpOWhaQURUTzlXZHM4eWFmRUNJSG82Ml9mVVBkZw",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wejl1MjA2eGlNTDBzMHRaMkdOTXJoV3pRTzh1VnMtZGNGY2hHRHgydUlUUDlJYkEwTXFFWnowQUxPRlhad18zamdmY2xJYWdwdXY0YXBFYVk3Q280N0dwSW5TOUxrOVBGZmRIVQ",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbzZwSnUyT3lhcFRCd2NOV2VDQWttbFlaLTRhcGxJY1g3c3hTbUZPbG9RbDVvejVZTDhvSVFSYnlYQjEwY0Y5QW1KXzZmMGd4anJudFpuWTE1U25lMTMzQnpRaERLam43a25DUTR0b2J0ZTZuNXNacE1nT3RXaVBTRDNDVEloLTdfMmZNSl8ydm1obFZVNE1USlpUNFUzakJVSGdLczVIMjlIaXFNbDFuOFo3ZmgwSzdIWUdYRkZOTS04SEVYQi1QMXJvcGJwX0Q2RVBVTmZrVjltQm8"
   ]
 }
