@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T16:13:38.356Z",
+  "updated": "2026-12-31T14:15:51.136Z",
   "items": [
+    {
+      "date": "2026-12-15",
+      "source": "Google News — sovereign AI Europe",
+      "title": "OpenNebula Systems and ASUS Collaborate to Advance Sovereign AI Infrastructures in Europe",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZk1JdHd0ZkZKbFo5WEFnSWVWNDFKQ3F3cDRKcWV0UU5FUjRkR3NkN2VGREItUGlseGdOSC1xUmk0MTR2Z1dkalprMlZRTVh1ZjNmQ0JOMzhub243eEVkOERIZkJDSlYxeHp1R3QxbHF4ckRfSG9tVzRHMk1DYWdHUlpFbFh5YjFaWEJpRTRpWC0yemVPajhSSk85UkZVMURKN2pSbkVyVjZfdlItOHVtTG9uZVc1R2tIZjQzaHk5eTFUbDNBVkhWbGxMUEZWVzJfdnQ0bDZRUURhSFJr?oc=5",
+      "commentary": "A European open-source cloud software vendor pairing with an Asian hardware manufacturer to market \"sovereign\" AI infrastructure illustrates where the continent's autonomy actually sits: in the orchestration and control layer, not in the silicon or the systems beneath it. Partnerships of this kind can genuinely reduce dependence on US hyperscaler platforms for deployment and data governance, but they leave the deeper accelerator supply chain untouched. The pattern matters for how EU programmes such as the AI Factories and any Cloud and AI Development Act define sovereignty in procurement terms — software control is cheaper to achieve than hardware control, and risks becoming the definition by default. Whether Europe treats such arrangements as sufficient or as a staging post towards its own compute stack will shape the credibility of sovereignty claims over the next procurement cycle."
+    },
     {
       "date": "2026-12-15",
       "source": "Google News — sovereign AI Europe",
@@ -161,13 +168,6 @@
       "title": "Deutsche Telekom advances sovereign AI in Germany: T.Capital Tech Fund invests in Mistral",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjg5RjRORXRfMGdCekZybFlFN2hCaE80R0NWa0txU0FhcE53N3M0aGgyVmpGd1BVRWZKWFJhYU9JSk5YQWw3cTlSbUlyczNodllpakVvSVZvRU5JR2VTNERSLUIyZ2x0NTBtZUFlanFBMFJnamtCX09LaTlpOGtjWENHN3FURUUxUTBONDBLeXlTYVYzak8wQjIxUnlMTG8yd1VDN3E4a0Y2a3lhTXRObUlFLW5MQnlER1RqWmxLSVNFLWFT?oc=5",
       "commentary": "Deutsche Telekom's T.Capital Tech Fund has taken a stake in Mistral, binding Germany's largest telecoms incumbent to France's principal frontier model developer. Cross-border capital of this kind does more for European capability than national champion rhetoric, because it gives a German distribution and infrastructure operator a direct interest in the survival of a non-American model provider. The pattern also underlines how thinly Europe's frontier bet is spread: a single French lab is absorbing much of the continent's strategic investment attention, concentrating risk in one balance sheet. Should that concentration persist, the case for a publicly anchored, multi-state alternative with patient financing becomes harder for member states to dismiss."
-    },
-    {
-      "date": "2026-11-18",
-      "source": "ECB",
-      "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-      "commentary": "The ECB has placed AI valuations alongside fiscal imbalances and geoeconomic tensions at the centre of its financial stability outlook, which moves AI from an industrial-policy file to a prudential one. For Europe the exposure is doubly awkward: euro area investors and firms are financially exposed to a concentrated set of largely non-European AI companies while also depending on those same firms for operational capability, so a market correction would hit both portfolios and production. Supervisory attention of this kind tends to precede data collection and disclosure requirements, which would at least make the scale of the dependency measurable. The policy question that follows is whether Europe treats concentration risk purely as something to be disclosed, or as an argument for building domestic alternatives that reduce it at source."
     }
   ],
   "seen": [
@@ -471,6 +471,17 @@
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtHZXRUSDBSSmdqbmZNTTFrd01faVJkMVQ3VjNDRjM4eWUzTEZuckVPWnZpX2x1aTdER2NZTEdpaklKYW15cHN5SXdmaFRmQi04SjVocGZMeDRMbU1PWlFva2tJdnJyNXpBQkVZcXdLODcwQmNFSURFZEl6enlkeVRYdndPdDY5MzVzXzhVOU8yRW96a0VIWVFpOWhaQURUTzlXZHM4eWFmRUNJSG82Ml9mVVBkZw",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wejl1MjA2eGlNTDBzMHRaMkdOTXJoV3pRTzh1VnMtZGNGY2hHRHgydUlUUDlJYkEwTXFFWnowQUxPRlhad18zamdmY2xJYWdwdXY0YXBFYVk3Q280N0dwSW5TOUxrOVBGZmRIVQ",
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbzZwSnUyT3lhcFRCd2NOV2VDQWttbFlaLTRhcGxJY1g3c3hTbUZPbG9RbDVvejVZTDhvSVFSYnlYQjEwY0Y5QW1KXzZmMGd4anJudFpuWTE1U25lMTMzQnpRaERLam43a25DUTR0b2J0ZTZuNXNacE1nT3RXaVBTRDNDVEloLTdfMmZNSl8ydm1obFZVNE1USlpUNFUzakJVSGdLczVIMjlIaXFNbDFuOFo3ZmgwSzdIWUdYRkZOTS04SEVYQi1QMXJvcGJwX0Q2RVBVTmZrVjltQm8",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbl9CVnU1NkZnMkswNzRNclMyNWpoMTBFcUZyajRHY3NvWS1QMENBSVhXbFRIdHhWcEw0VmxselRITWpLNGZCUElfNExQTkEwTks5TlZvNjhxc0JWQVUtZVMzNFhyeDRaNEY5c1VtNEhNQVh2MlctWjhfT2U3QWdkQXJRNFBaS2lfRHdNUkxqOWotYlo0QnRoTWpyRVY0aW4ybmJHT3BlckRyeF8tYmVpcXE3VnpEMmc2WDhiV1d2NU9kckZZLXJud2pvS0NBekhKSHFBVVdNTlliUWdodDl5U0hR"
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbl9CVnU1NkZnMkswNzRNclMyNWpoMTBFcUZyajRHY3NvWS1QMENBSVhXbFRIdHhWcEw0VmxselRITWpLNGZCUElfNExQTkEwTks5TlZvNjhxc0JWQVUtZVMzNFhyeDRaNEY5c1VtNEhNQVh2MlctWjhfT2U3QWdkQXJRNFBaS2lfRHdNUkxqOWotYlo0QnRoTWpyRVY0aW4ybmJHT3BlckRyeF8tYmVpcXE3VnpEMmc2WDhiV1d2NU9kckZZLXJud2pvS0NBekhKSHFBVVdNTlliUWdodDl5U0hR",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNFNoTFVfbFlpNkxaZVZuSzBKUS1qVktvM18tRVV1N0M1R1pKM0U0cUlsU2dOODJJUGZnM3dDa1dQYWtTY3BJRVh3ckhTT29vTzdrUkVHZ2hBSkw1VVAyNGxwc1k0dDlqMDl3YUJaSzhETmlYTUVVWXVXcmFfRXZxNnNIN19jWXdHZVdKV21NdVh4SnUxaG9WcmpxaFFjUmJad1JZaWRwZ0Y5RHJfUHV6RFZTOURNNUVjMlF6TTI5YU5SYWM4eDhzb3g1WjlWWHo3eUdGM3gzQ050X3huTm1uWQ",
+    "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZk1JdHd0ZkZKbFo5WEFnSWVWNDFKQ3F3cDRKcWV0UU5FUjRkR3NkN2VGREItUGlseGdOSC1xUmk0MTR2Z1dkalprMlZRTVh1ZjNmQ0JOMzhub243eEVkOERIZkJDSlYxeHp1R3QxbHF4ckRfSG9tVzRHMk1DYWdHUlpFbFh5YjFaWEJpRTRpWC0yemVPajhSSk85UkZVMURKN2pSbkVyVjZfdlItOHVtTG9uZVc1R2tIZjQzaHk5eTFUbDNBVkhWbGxMUEZWVzJfdnQ0bDZRUURhSFJr",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY2NkMjRfbFppaFU5ZlQySEZzOGt6cnFvb01LVkxmZzJqMUxjRl9lUjB0Q3RsX2xhLUU0ZFphVVlQajVzUWN4dGdvYy1WNEZmQm0wMXJiYmZmU25UY09vMFA3R1kzVzhIV1RfTVJ6R1Z4bXQ1Y0FQUjVLeEFxUHdyVFVaR1pzQTc5eVVCa0p3UWhDd0J1X1BPWGdHYTJWaFRrcGRKR0V1dkFhdHhDM1dpTktXTzY2ZFNkdjA1ek5QSVJLQThqeGRfcElQZE1FZ01QOWxlcF9uRENMREFuS1Rj",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMTEyWmFGMlVWOEhmaWpHbmpIUFE5Y05LOUFNMnBiekZzMVczX3UtYkJBa0FtMWZjWVJfRTZhLUlwNE82RUVmVEdFeU42Y01WOHhfUmRXTWtLakpUdUlhY3BqeFNTdEVOMUtCaEFTcFI2dXJOYjNRckIySE5iWXFWUXRQdUkxVWhsV251SzgxTmNhcEtQNEtLSEQxMnhpX3lsdnM0U1YyMmQ3Y0d2bTg4Y3JGLVZFeXRZaXkxWWEyNXJaM1JMZlVVLWdXR2R1cGhwUENUZXhSQzhVWFpYWGc",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQmVxX2RYRGw2blNyODRWWmJockxwSldfbXN6U01BS3F3U2pNNGJkTUVZTzhYcnN4TjdCU1RCNWF3ZTdZWldCbTR5dThDNGh4OFU4dktmMENpZUdacDloZmUxQUpnQ3p0OGpZMTNfYVlKbFpjTnVydXlndFdQbUhYVFY5QnRSNWxCSnBzdDAyRTJ2MFFyVjlKRGN4VlhVWDU4dENDaXNFNW40SFkxazhwYXZVWTJHaV9mMW9VX1BQWnc5YklSeHNNTGhwcGRETTZ4MVlrNklPYUlJQU1o",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNandMbVhzaEs4aU5oN21NRlZFT19XQzFZRzk2UkVzNVBCdExEM0VkNm40dDJPZ2VJWFN1SEx4NzNZWDcxMFE3bjhHcUwzUFhZNzVQRC1XenNlSVhIV0NyNjZTYnl3TC1WSm1UcmFFdWNMZWFMd0JCVER2V2kzQjlrWHpjZk5zamhEeUlSVGdQTnNGWnpuQWltdEhSZmZvVFBVNXBZTTRkcW42WTlzMVZCc2lGQ0ZXQm9zZE5iWHRIV3o2UGtQRF9nUjVJalBKNWxlZ29N",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdEJuNWliVVc1NTJGMFl5Zy1rdjZPV2gxdXlQZ2tHWWFIUUNIdGhLT3BOc2RKZGNFM2tNRXY3Z3hsOWVtMGRkRFc5cEV4NldtbG01QWw5QzNYWlJKbTgyNWJiZ2FXejZPWlNKZnRvbW9MUmZqN214aXFDWGVHcFNNVzVLV3FIZ1VwYjdjNFltdXIwLVR1N0d2MjdZTUhESndVZzlSUFFNMTR0RFR6QWdMeXYzNGkxYjBQdExZZGxESGtxQXhvcWd2eDJSY2psTWVpR2VMcDJVS2NmU0RjQUkw",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOEY3OVJ4Z2pXQTdsRmRZTmNjRjlTVUJ2eWNLZXZlc2JBOUJSM3pmVkNUS3diQmVEQ1Yza0VkUUhaS2txbnZpQ0thOFlzOGJSaDF2cTVPSGkyUUR3c0lQU1IwTFZ4cmdKLUQySy1wUmFjallaUVlrWklVY2ZoYy14Z3d2dVhSZ0YyelA1VThWVTNDWkFyZ21HV1VEdkphRWNrRXFwNG5TUmF0ZXhMWmFJSkd2RUY0V1hWNXRuOThPVDFQa1RxaE0xVUJOaWlKcUFOUnFNYUtzWFhBRFE",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdzg4QVk3YzhMT1YweUxMSWw1TGM1d2Z5V3lUa2RWT2ppYzlNTHRZa1BoeXBBQTJLZW5xSGlCMlN5aV94ZXlEME9yTVA0dEUzYlFrdG4zZkpJTy1JcHE5cmJtTHdUVUJBekNnQkFzN1lQU2VTX2IzbUF0cVVkaUZuVHVlMlYycGVnVmMtY05mX2tkVFRyamZRaFhMZmJwYjV2eVJCb2FzZXdZWVJUV1FKT3B2Y2lZRjI5akNmRExFWVI5VE5QWFB3UFRfekdISWlWM1lrOXgyRU83b2NNa0hSb1hn",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmZDZGxyMnlSb01TNkJwQVotUDd3VE9zTVlKaWxHS3NyYUUtdkdmeGxGY2tKdmlXS0txWHNfUjVaY0hubVhUTTVsbFhhNVV0Zk95bGZfcDZSNEJxM0QxVjJMQ3QtVlNGYmFOOGl0cnNyOUotVHBHdUtIYnhlMFY4Z3JqS3lyUm9fMXVmMWJfSWtnVGtzek5VVUctS3BERUZGVHR6WEU5ME1UY3FKTlJqbzBlY3lCSU5vdkp5SzhMZE5WQ2l2NXZLV0hka2VHT1VGOHhNUXFMcWE4WXFwXzBn"
   ]
 }
